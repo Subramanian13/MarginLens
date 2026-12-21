@@ -1,0 +1,1384 @@
+{
+  "companies": [
+    {
+      "company_id": "SME-001",
+      "company_name": "Atlas Transport Ltd",
+      "periods": [
+        {
+          "statement_id": "SME-001-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "company_id": "SME-002",
+      "company_name": "Oakfield Construction Ltd",
+      "periods": [
+        {
+          "statement_id": "SME-002-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "company_id": "SME-003",
+      "company_name": "Summit Scaffolding Ltd",
+      "periods": [
+        {
+          "statement_id": "SME-003-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "company_id": "SME-004",
+      "company_name": "Meridian Transport Ltd",
+      "periods": [
+        {
+          "statement_id": "SME-004-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31"
+        }
+      ]
+    }
+  ],
+  "scenarios": {
+    "SME-001": {
+      "profile": {
+        "company": {
+          "company_id": "SME-001",
+          "company_name": "Atlas Transport Ltd",
+          "industry": "Freight transport by road",
+          "sic_code": "49410",
+          "employee_count": 25,
+          "is_demo_customer": true,
+          "source": "synthetic_demo"
+        },
+        "statement": {
+          "statement_id": "SME-001-2026",
+          "company_id": "SME-001",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "turnover": "2000000.00",
+          "reported_ebitda": "240000.00",
+          "currency": "GBP",
+          "accounting_basis": "accrual",
+          "source": "synthetic_demo",
+          "has_detailed_pnl": true
+        },
+        "ebitda_margin": "0.12",
+        "expenses": [
+          {
+            "expense_id": "SME-001-2026-fuel",
+            "statement_id": "SME-001-2026",
+            "category_id": "fuel",
+            "amount": "360000.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-001-2026-insurance",
+            "statement_id": "SME-001-2026",
+            "category_id": "insurance",
+            "amount": "100000.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-001-2026-maintenance",
+            "statement_id": "SME-001-2026",
+            "category_id": "maintenance",
+            "amount": "160000.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-001-2026-other",
+            "statement_id": "SME-001-2026",
+            "category_id": "other",
+            "amount": "380000.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-001-2026-premises",
+            "statement_id": "SME-001-2026",
+            "category_id": "premises",
+            "amount": "120000.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-001-2026-staff",
+            "statement_id": "SME-001-2026",
+            "category_id": "staff",
+            "amount": "640000.00",
+            "source": "synthetic_demo"
+          }
+        ],
+        "context": [
+          {
+            "context_id": "SME-001-driver_employment_model",
+            "company_id": "SME-001",
+            "context_key": "driver_employment_model",
+            "context_value": {
+              "value": "directly employed"
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo",
+            "confirmation_status": "unconfirmed"
+          },
+          {
+            "context_id": "SME-001-fleet_size",
+            "company_id": "SME-001",
+            "context_key": "fleet_size",
+            "context_value": {
+              "value": 20
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo",
+            "confirmation_status": "unconfirmed"
+          },
+          {
+            "context_id": "SME-001-fuel_procurement_model",
+            "company_id": "SME-001",
+            "context_key": "fuel_procurement_model",
+            "context_value": {
+              "value": "unknown"
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo",
+            "confirmation_status": "unconfirmed"
+          },
+          {
+            "context_id": "SME-001-vehicle_ownership",
+            "company_id": "SME-001",
+            "context_key": "vehicle_ownership",
+            "context_value": {
+              "value": "owned"
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo",
+            "confirmation_status": "unconfirmed"
+          }
+        ]
+      },
+      "attribution": {
+        "benchmark": {
+          "statement_id": "SME-001-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "2000000.00",
+          "customer_ebitda": "240000.00",
+          "customer_margin": "0.12000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.11080000",
+          "supplementary_statistics": {
+            "median_margin": "0.12355000",
+            "first_quartile": "0.04770000",
+            "third_quartile": "0.18287500",
+            "interquartile_range": "0.13517500"
+          },
+          "selected_turnover_tolerance": "0.25",
+          "peer_count": 40,
+          "reliability": "low_sensitivity",
+          "limitations": [],
+          "preliminary_detailed_pnl_eligible": true,
+          "capability": "full_attribution",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "-0.00920000",
+          "manual_simulation_available": true
+        },
+        "attribution": {
+          "customer_margin": "0.12000000",
+          "peer_margin": "0.11080000",
+          "net_gap": "-0.00920000",
+          "positive_contributions": "0.06094911",
+          "negative_contributions": "-0.07014911",
+          "monetary_equivalent": "-18400.00",
+          "reconciliation_residual": "0E-8",
+          "waterfall": [
+            {
+              "category_id": "other",
+              "start_margin": "0.12000000",
+              "contribution": "0.04926948",
+              "end_margin": "0.16926948"
+            },
+            {
+              "category_id": "maintenance",
+              "start_margin": "0.16926948",
+              "contribution": "-0.03461861",
+              "end_margin": "0.13465087"
+            },
+            {
+              "category_id": "fuel",
+              "start_margin": "0.13465087",
+              "contribution": "-0.02223497",
+              "end_margin": "0.11241590"
+            },
+            {
+              "category_id": "staff",
+              "start_margin": "0.11241590",
+              "contribution": "0.01167963",
+              "end_margin": "0.12409553"
+            },
+            {
+              "category_id": "insurance",
+              "start_margin": "0.12409553",
+              "contribution": "-0.01066885",
+              "end_margin": "0.11342668"
+            },
+            {
+              "category_id": "premises",
+              "start_margin": "0.11342668",
+              "contribution": "-0.00262668",
+              "end_margin": "0.11080000"
+            },
+            {
+              "category_id": "contractors",
+              "start_margin": "0.11080000",
+              "contribution": "0E-8",
+              "end_margin": "0.11080000"
+            },
+            {
+              "category_id": "materials",
+              "start_margin": "0.11080000",
+              "contribution": "0E-8",
+              "end_margin": "0.11080000"
+            },
+            {
+              "category_id": "utilities",
+              "start_margin": "0.11080000",
+              "contribution": "0E-8",
+              "end_margin": "0.11080000"
+            }
+          ]
+        }
+      },
+      "expenses": {
+        "benchmark": {
+          "statement_id": "SME-001-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "2000000.00",
+          "customer_ebitda": "240000.00",
+          "customer_margin": "0.12000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.11080000",
+          "supplementary_statistics": {
+            "median_margin": "0.12355000",
+            "first_quartile": "0.04770000",
+            "third_quartile": "0.18287500",
+            "interquartile_range": "0.13517500"
+          },
+          "selected_turnover_tolerance": "0.25",
+          "peer_count": 40,
+          "reliability": "low_sensitivity",
+          "limitations": [],
+          "preliminary_detailed_pnl_eligible": true,
+          "capability": "full_attribution",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "-0.00920000",
+          "manual_simulation_available": true
+        },
+        "expenses": [
+          {
+            "category_id": "other",
+            "display_name": "Other operating expenses",
+            "customer_status": "observed_positive",
+            "customer_amount": "380000.00",
+            "customer_ratio": "0.19000000",
+            "peer_mean_ratio": "0.14073052",
+            "peer_median_ratio": "0.14114444",
+            "peer_first_quartile": "0.12600488",
+            "peer_third_quartile": "0.15544962",
+            "peer_iqr": "0.02944475",
+            "contribution": "0.04926948",
+            "absolute_ratio_difference": "0.04926948",
+            "relative_difference": "0.35009806",
+            "monetary_equivalent": "98538.96",
+            "reliability": "low"
+          },
+          {
+            "category_id": "maintenance",
+            "display_name": "Vehicle and equipment maintenance",
+            "customer_status": "observed_positive",
+            "customer_amount": "160000.00",
+            "customer_ratio": "0.08000000",
+            "peer_mean_ratio": "0.11461861",
+            "peer_median_ratio": "0.11335062",
+            "peer_first_quartile": "0.09971650",
+            "peer_third_quartile": "0.12568570",
+            "peer_iqr": "0.02596920",
+            "contribution": "-0.03461861",
+            "absolute_ratio_difference": "0.03461861",
+            "relative_difference": "-0.30203304",
+            "monetary_equivalent": "-69237.21",
+            "reliability": "low"
+          },
+          {
+            "category_id": "fuel",
+            "display_name": "Fuel",
+            "customer_status": "observed_positive",
+            "customer_amount": "360000.00",
+            "customer_ratio": "0.18000000",
+            "peer_mean_ratio": "0.20223498",
+            "peer_median_ratio": "0.20521621",
+            "peer_first_quartile": "0.17848622",
+            "peer_third_quartile": "0.22361934",
+            "peer_iqr": "0.04513312",
+            "contribution": "-0.02223498",
+            "absolute_ratio_difference": "0.02223498",
+            "relative_difference": "-0.10994624",
+            "monetary_equivalent": "-44469.95",
+            "reliability": "low"
+          },
+          {
+            "category_id": "staff",
+            "display_name": "Staff costs",
+            "customer_status": "observed_positive",
+            "customer_amount": "640000.00",
+            "customer_ratio": "0.32000000",
+            "peer_mean_ratio": "0.30832037",
+            "peer_median_ratio": "0.30175030",
+            "peer_first_quartile": "0.27937503",
+            "peer_third_quartile": "0.33908162",
+            "peer_iqr": "0.05970658",
+            "contribution": "0.01167963",
+            "absolute_ratio_difference": "0.01167963",
+            "relative_difference": "0.03788146",
+            "monetary_equivalent": "23359.25",
+            "reliability": "low"
+          },
+          {
+            "category_id": "insurance",
+            "display_name": "Insurance",
+            "customer_status": "observed_positive",
+            "customer_amount": "100000.00",
+            "customer_ratio": "0.05000000",
+            "peer_mean_ratio": "0.06066885",
+            "peer_median_ratio": "0.05902022",
+            "peer_first_quartile": "0.05196173",
+            "peer_third_quartile": "0.06898227",
+            "peer_iqr": "0.01702054",
+            "contribution": "-0.01066885",
+            "absolute_ratio_difference": "0.01066885",
+            "relative_difference": "-0.17585377",
+            "monetary_equivalent": "-21337.69",
+            "reliability": "low"
+          },
+          {
+            "category_id": "premises",
+            "display_name": "Premises",
+            "customer_status": "observed_positive",
+            "customer_amount": "120000.00",
+            "customer_ratio": "0.06000000",
+            "peer_mean_ratio": "0.06262668",
+            "peer_median_ratio": "0.06073885",
+            "peer_first_quartile": "0.05299343",
+            "peer_third_quartile": "0.07072115",
+            "peer_iqr": "0.01772772",
+            "contribution": "-0.00262668",
+            "absolute_ratio_difference": "0.00262668",
+            "relative_difference": "-0.04194187",
+            "monetary_equivalent": "-5253.36",
+            "reliability": "low"
+          },
+          {
+            "category_id": "contractors",
+            "display_name": "Contractor and subcontractor costs",
+            "customer_status": "verified_non_applicable",
+            "customer_amount": "0.00",
+            "customer_ratio": "0E-8",
+            "peer_mean_ratio": "0E-8",
+            "peer_median_ratio": "0E-8",
+            "peer_first_quartile": "0E-8",
+            "peer_third_quartile": "0E-8",
+            "peer_iqr": "0E-8",
+            "contribution": "0E-8",
+            "absolute_ratio_difference": "0E-8",
+            "relative_difference": null,
+            "monetary_equivalent": "0.00",
+            "reliability": "low"
+          },
+          {
+            "category_id": "materials",
+            "display_name": "Materials and supplies",
+            "customer_status": "verified_non_applicable",
+            "customer_amount": "0.00",
+            "customer_ratio": "0E-8",
+            "peer_mean_ratio": "0E-8",
+            "peer_median_ratio": "0E-8",
+            "peer_first_quartile": "0E-8",
+            "peer_third_quartile": "0E-8",
+            "peer_iqr": "0E-8",
+            "contribution": "0E-8",
+            "absolute_ratio_difference": "0E-8",
+            "relative_difference": null,
+            "monetary_equivalent": "0.00",
+            "reliability": "low"
+          },
+          {
+            "category_id": "utilities",
+            "display_name": "Energy and utilities",
+            "customer_status": "verified_non_applicable",
+            "customer_amount": "0.00",
+            "customer_ratio": "0E-8",
+            "peer_mean_ratio": "0E-8",
+            "peer_median_ratio": "0E-8",
+            "peer_first_quartile": "0E-8",
+            "peer_third_quartile": "0E-8",
+            "peer_iqr": "0E-8",
+            "contribution": "0E-8",
+            "absolute_ratio_difference": "0E-8",
+            "relative_difference": null,
+            "monetary_equivalent": "0.00",
+            "reliability": "low"
+          }
+        ]
+      }
+    },
+    "SME-002": {
+      "profile": {
+        "company": {
+          "company_id": "SME-002",
+          "company_name": "Oakfield Construction Ltd",
+          "industry": "Construction of domestic buildings",
+          "sic_code": "41202",
+          "employee_count": null,
+          "is_demo_customer": true,
+          "source": "synthetic_demo"
+        },
+        "statement": {
+          "statement_id": "SME-002-2026",
+          "company_id": "SME-002",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "turnover": "3000000.00",
+          "reported_ebitda": "300000.00",
+          "currency": "GBP",
+          "accounting_basis": "accrual",
+          "source": "synthetic_demo",
+          "has_detailed_pnl": false
+        },
+        "ebitda_margin": "0.1",
+        "expenses": null,
+        "context": []
+      },
+      "attribution": {
+        "benchmark": {
+          "statement_id": "SME-002-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "3000000.00",
+          "customer_ebitda": "300000.00",
+          "customer_margin": "0.10000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.09556393",
+          "supplementary_statistics": {
+            "median_margin": "0.09860000",
+            "first_quartile": "0.05050000",
+            "third_quartile": "0.16090000",
+            "interquartile_range": "0.11040000"
+          },
+          "selected_turnover_tolerance": "0.50",
+          "peer_count": 61,
+          "reliability": "low_sensitivity",
+          "limitations": [
+            "CUSTOMER_PNL_UNAVAILABLE",
+            "EXPANDED_TURNOVER_TOLERANCE"
+          ],
+          "preliminary_detailed_pnl_eligible": false,
+          "capability": "margin_only",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "-0.00443607",
+          "manual_simulation_available": false
+        },
+        "attribution": null
+      },
+      "expenses": {
+        "benchmark": {
+          "statement_id": "SME-002-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "3000000.00",
+          "customer_ebitda": "300000.00",
+          "customer_margin": "0.10000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.09556393",
+          "supplementary_statistics": {
+            "median_margin": "0.09860000",
+            "first_quartile": "0.05050000",
+            "third_quartile": "0.16090000",
+            "interquartile_range": "0.11040000"
+          },
+          "selected_turnover_tolerance": "0.50",
+          "peer_count": 61,
+          "reliability": "low_sensitivity",
+          "limitations": [
+            "CUSTOMER_PNL_UNAVAILABLE",
+            "EXPANDED_TURNOVER_TOLERANCE"
+          ],
+          "preliminary_detailed_pnl_eligible": false,
+          "capability": "margin_only",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "-0.00443607",
+          "manual_simulation_available": false
+        },
+        "expenses": null
+      }
+    },
+    "SME-003": {
+      "profile": {
+        "company": {
+          "company_id": "SME-003",
+          "company_name": "Summit Scaffolding Ltd",
+          "industry": "Scaffold erection",
+          "sic_code": "43991",
+          "employee_count": null,
+          "is_demo_customer": true,
+          "source": "synthetic_demo"
+        },
+        "statement": {
+          "statement_id": "SME-003-2026",
+          "company_id": "SME-003",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "turnover": "800000.00",
+          "reported_ebitda": "112000.00",
+          "currency": "GBP",
+          "accounting_basis": "accrual",
+          "source": "synthetic_demo",
+          "has_detailed_pnl": true
+        },
+        "ebitda_margin": "0.14",
+        "expenses": [
+          {
+            "expense_id": "SME-003-2026-contractors",
+            "statement_id": "SME-003-2026",
+            "category_id": "contractors",
+            "amount": "82560.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-insurance",
+            "statement_id": "SME-003-2026",
+            "category_id": "insurance",
+            "amount": "34400.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-maintenance",
+            "statement_id": "SME-003-2026",
+            "category_id": "maintenance",
+            "amount": "116960.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-materials",
+            "statement_id": "SME-003-2026",
+            "category_id": "materials",
+            "amount": "89440.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-other",
+            "statement_id": "SME-003-2026",
+            "category_id": "other",
+            "amount": "41280.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-premises",
+            "statement_id": "SME-003-2026",
+            "category_id": "premises",
+            "amount": "41280.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-staff",
+            "statement_id": "SME-003-2026",
+            "category_id": "staff",
+            "amount": "261440.00",
+            "source": "synthetic_demo"
+          },
+          {
+            "expense_id": "SME-003-2026-utilities",
+            "statement_id": "SME-003-2026",
+            "category_id": "utilities",
+            "amount": "20640.00",
+            "source": "synthetic_demo"
+          }
+        ],
+        "context": []
+      },
+      "attribution": {
+        "benchmark": {
+          "statement_id": "SME-003-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "800000.00",
+          "customer_ebitda": "112000.00",
+          "customer_margin": "0.14000000",
+          "availability": "unavailable",
+          "selected_method": null,
+          "benchmark_margin": null,
+          "supplementary_statistics": null,
+          "selected_turnover_tolerance": null,
+          "peer_count": null,
+          "reliability": "insufficient_peers",
+          "limitations": [
+            "COMPLETE_PNL_COHORT_INSUFFICIENT",
+            "INSUFFICIENT_ELIGIBLE_PEERS"
+          ],
+          "preliminary_detailed_pnl_eligible": false,
+          "capability": "unavailable",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": null,
+          "manual_simulation_available": true
+        },
+        "attribution": null
+      },
+      "expenses": {
+        "benchmark": {
+          "statement_id": "SME-003-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "800000.00",
+          "customer_ebitda": "112000.00",
+          "customer_margin": "0.14000000",
+          "availability": "unavailable",
+          "selected_method": null,
+          "benchmark_margin": null,
+          "supplementary_statistics": null,
+          "selected_turnover_tolerance": null,
+          "peer_count": null,
+          "reliability": "insufficient_peers",
+          "limitations": [
+            "COMPLETE_PNL_COHORT_INSUFFICIENT",
+            "INSUFFICIENT_ELIGIBLE_PEERS"
+          ],
+          "preliminary_detailed_pnl_eligible": false,
+          "capability": "unavailable",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": null,
+          "manual_simulation_available": true
+        },
+        "expenses": null
+      },
+      "manual": {
+        "statement_id": "SME-003-2026",
+        "scenario": "manual",
+        "availability": "available",
+        "limitations": [],
+        "assumptions": {
+          "turnover_unchanged": true,
+          "other_expenses_unchanged": true,
+          "implementation_costs_included": false,
+          "indirect_financial_or_operational_effects_included": false,
+          "hypothetical": true,
+          "forecast": false,
+          "achievable_savings_guaranteed": false
+        },
+        "result": {
+          "expenses": [
+            {
+              "category_id": "staff",
+              "original_expense": "261440.00",
+              "hypothetical_expense": "235296.00",
+              "expense_reduction": "26144.00",
+              "reduction_percentage": "0.10000000"
+            }
+          ],
+          "total_expense_reduction": "26144.00",
+          "original_ebitda": "112000.00",
+          "hypothetical_ebitda": "138144.00",
+          "original_margin": "0.14000000",
+          "hypothetical_margin": "0.17268000",
+          "margin_improvement": "0.03268000",
+          "remaining_signed_gap": null
+        }
+      }
+    },
+    "SME-004": {
+      "profile": {
+        "company": {
+          "company_id": "SME-004",
+          "company_name": "Meridian Transport Ltd",
+          "industry": "Freight transport by road",
+          "sic_code": "49410",
+          "employee_count": 28,
+          "is_demo_customer": true,
+          "source": "synthetic_demo_supplement"
+        },
+        "statement": {
+          "statement_id": "SME-004-2026",
+          "company_id": "SME-004",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "turnover": "2000000.00",
+          "reported_ebitda": "100000.00",
+          "currency": "GBP",
+          "accounting_basis": "accrual",
+          "source": "synthetic_demo_supplement",
+          "has_detailed_pnl": true
+        },
+        "ebitda_margin": "0.05",
+        "expenses": [
+          {
+            "expense_id": "SME-004-2026-fuel",
+            "statement_id": "SME-004-2026",
+            "category_id": "fuel",
+            "amount": "440000.00",
+            "source": "synthetic_demo_supplement"
+          },
+          {
+            "expense_id": "SME-004-2026-insurance",
+            "statement_id": "SME-004-2026",
+            "category_id": "insurance",
+            "amount": "100000.00",
+            "source": "synthetic_demo_supplement"
+          },
+          {
+            "expense_id": "SME-004-2026-maintenance",
+            "statement_id": "SME-004-2026",
+            "category_id": "maintenance",
+            "amount": "200000.00",
+            "source": "synthetic_demo_supplement"
+          },
+          {
+            "expense_id": "SME-004-2026-other",
+            "statement_id": "SME-004-2026",
+            "category_id": "other",
+            "amount": "320000.00",
+            "source": "synthetic_demo_supplement"
+          },
+          {
+            "expense_id": "SME-004-2026-premises",
+            "statement_id": "SME-004-2026",
+            "category_id": "premises",
+            "amount": "140000.00",
+            "source": "synthetic_demo_supplement"
+          },
+          {
+            "expense_id": "SME-004-2026-staff",
+            "statement_id": "SME-004-2026",
+            "category_id": "staff",
+            "amount": "700000.00",
+            "source": "synthetic_demo_supplement"
+          }
+        ],
+        "context": [
+          {
+            "context_id": "SME-004-driver_employment_model",
+            "company_id": "SME-004",
+            "context_key": "driver_employment_model",
+            "context_value": {
+              "value": "directly employed"
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo_supplement",
+            "confirmation_status": "unconfirmed"
+          },
+          {
+            "context_id": "SME-004-fleet_size",
+            "company_id": "SME-004",
+            "context_key": "fleet_size",
+            "context_value": {
+              "value": 22
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo_supplement",
+            "confirmation_status": "unconfirmed"
+          },
+          {
+            "context_id": "SME-004-fuel_procurement_model",
+            "company_id": "SME-004",
+            "context_key": "fuel_procurement_model",
+            "context_value": {
+              "value": "unknown"
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo_supplement",
+            "confirmation_status": "unconfirmed"
+          },
+          {
+            "context_id": "SME-004-vehicle_ownership",
+            "company_id": "SME-004",
+            "context_key": "vehicle_ownership",
+            "context_value": {
+              "value": "owned"
+            },
+            "effective_from": "2025-04-01",
+            "effective_until": null,
+            "source": "synthetic_demo_supplement",
+            "confirmation_status": "unconfirmed"
+          }
+        ]
+      },
+      "attribution": {
+        "benchmark": {
+          "statement_id": "SME-004-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "2000000.00",
+          "customer_ebitda": "100000.00",
+          "customer_margin": "0.05000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.11102439",
+          "supplementary_statistics": {
+            "median_margin": "0.12000000",
+            "first_quartile": "0.04950000",
+            "third_quartile": "0.18260000",
+            "interquartile_range": "0.13310000"
+          },
+          "selected_turnover_tolerance": "0.25",
+          "peer_count": 41,
+          "reliability": "low_sensitivity",
+          "limitations": [],
+          "preliminary_detailed_pnl_eligible": true,
+          "capability": "full_attribution",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "0.06102439",
+          "manual_simulation_available": true
+        },
+        "attribution": {
+          "customer_margin": "0.05000000",
+          "peer_margin": "0.11102439",
+          "net_gap": "0.06102439",
+          "positive_contributions": "0.08520727",
+          "negative_contributions": "-0.02418288",
+          "monetary_equivalent": "122048.78",
+          "reconciliation_residual": "0E-8",
+          "waterfall": [
+            {
+              "category_id": "staff",
+              "start_margin": "0.05000000",
+              "contribution": "0.04139476",
+              "end_margin": "0.09139476"
+            },
+            {
+              "category_id": "fuel",
+              "start_margin": "0.09139476",
+              "contribution": "0.01830734",
+              "end_margin": "0.10970210"
+            },
+            {
+              "category_id": "other",
+              "start_margin": "0.10970210",
+              "contribution": "0.01806779",
+              "end_margin": "0.12776989"
+            },
+            {
+              "category_id": "maintenance",
+              "start_margin": "0.12776989",
+              "contribution": "-0.01377425",
+              "end_margin": "0.11399564"
+            },
+            {
+              "category_id": "insurance",
+              "start_margin": "0.11399564",
+              "contribution": "-0.01040863",
+              "end_margin": "0.10358701"
+            },
+            {
+              "category_id": "premises",
+              "start_margin": "0.10358701",
+              "contribution": "0.00743738",
+              "end_margin": "0.11102439"
+            },
+            {
+              "category_id": "contractors",
+              "start_margin": "0.11102439",
+              "contribution": "0E-8",
+              "end_margin": "0.11102439"
+            },
+            {
+              "category_id": "materials",
+              "start_margin": "0.11102439",
+              "contribution": "0E-8",
+              "end_margin": "0.11102439"
+            },
+            {
+              "category_id": "utilities",
+              "start_margin": "0.11102439",
+              "contribution": "0E-8",
+              "end_margin": "0.11102439"
+            }
+          ]
+        }
+      },
+      "expenses": {
+        "benchmark": {
+          "statement_id": "SME-004-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "2000000.00",
+          "customer_ebitda": "100000.00",
+          "customer_margin": "0.05000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.11102439",
+          "supplementary_statistics": {
+            "median_margin": "0.12000000",
+            "first_quartile": "0.04950000",
+            "third_quartile": "0.18260000",
+            "interquartile_range": "0.13310000"
+          },
+          "selected_turnover_tolerance": "0.25",
+          "peer_count": 41,
+          "reliability": "low_sensitivity",
+          "limitations": [],
+          "preliminary_detailed_pnl_eligible": true,
+          "capability": "full_attribution",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "0.06102439",
+          "manual_simulation_available": true
+        },
+        "expenses": [
+          {
+            "category_id": "staff",
+            "display_name": "Staff costs",
+            "customer_status": "observed_positive",
+            "customer_amount": "700000.00",
+            "customer_ratio": "0.35000000",
+            "peer_mean_ratio": "0.30860524",
+            "peer_median_ratio": "0.30293520",
+            "peer_first_quartile": "0.28076556",
+            "peer_third_quartile": "0.33797089",
+            "peer_iqr": "0.05720534",
+            "contribution": "0.04139476",
+            "absolute_ratio_difference": "0.04139476",
+            "relative_difference": "0.13413498",
+            "monetary_equivalent": "82789.51",
+            "reliability": "low"
+          },
+          {
+            "category_id": "fuel",
+            "display_name": "Fuel",
+            "customer_status": "observed_positive",
+            "customer_amount": "440000.00",
+            "customer_ratio": "0.22000000",
+            "peer_mean_ratio": "0.20169266",
+            "peer_median_ratio": "0.20500671",
+            "peer_first_quartile": "0.17849275",
+            "peer_third_quartile": "0.22315715",
+            "peer_iqr": "0.04466440",
+            "contribution": "0.01830734",
+            "absolute_ratio_difference": "0.01830734",
+            "relative_difference": "0.09076851",
+            "monetary_equivalent": "36614.68",
+            "reliability": "low"
+          },
+          {
+            "category_id": "other",
+            "display_name": "Other operating expenses",
+            "customer_status": "observed_positive",
+            "customer_amount": "320000.00",
+            "customer_ratio": "0.16000000",
+            "peer_mean_ratio": "0.14193221",
+            "peer_median_ratio": "0.14217071",
+            "peer_first_quartile": "0.12641924",
+            "peer_third_quartile": "0.15561827",
+            "peer_iqr": "0.02919903",
+            "contribution": "0.01806779",
+            "absolute_ratio_difference": "0.01806779",
+            "relative_difference": "0.12729870",
+            "monetary_equivalent": "36135.57",
+            "reliability": "low"
+          },
+          {
+            "category_id": "maintenance",
+            "display_name": "Vehicle and equipment maintenance",
+            "customer_status": "observed_positive",
+            "customer_amount": "200000.00",
+            "customer_ratio": "0.10000000",
+            "peer_mean_ratio": "0.11377425",
+            "peer_median_ratio": "0.11285522",
+            "peer_first_quartile": "0.09940321",
+            "peer_third_quartile": "0.12507059",
+            "peer_iqr": "0.02566738",
+            "contribution": "-0.01377425",
+            "absolute_ratio_difference": "0.01377425",
+            "relative_difference": "-0.12106650",
+            "monetary_equivalent": "-27548.50",
+            "reliability": "low"
+          },
+          {
+            "category_id": "insurance",
+            "display_name": "Insurance",
+            "customer_status": "observed_positive",
+            "customer_amount": "100000.00",
+            "customer_ratio": "0.05000000",
+            "peer_mean_ratio": "0.06040863",
+            "peer_median_ratio": "0.05861331",
+            "peer_first_quartile": "0.05117998",
+            "peer_third_quartile": "0.06896293",
+            "peer_iqr": "0.01778295",
+            "contribution": "-0.01040863",
+            "absolute_ratio_difference": "0.01040863",
+            "relative_difference": "-0.17230369",
+            "monetary_equivalent": "-20817.26",
+            "reliability": "low"
+          },
+          {
+            "category_id": "premises",
+            "display_name": "Premises",
+            "customer_status": "observed_positive",
+            "customer_amount": "140000.00",
+            "customer_ratio": "0.07000000",
+            "peer_mean_ratio": "0.06256262",
+            "peer_median_ratio": "0.06021540",
+            "peer_first_quartile": "0.05301632",
+            "peer_third_quartile": "0.06988199",
+            "peer_iqr": "0.01686567",
+            "contribution": "0.00743738",
+            "absolute_ratio_difference": "0.00743738",
+            "relative_difference": "0.11887906",
+            "monetary_equivalent": "14874.77",
+            "reliability": "low"
+          },
+          {
+            "category_id": "contractors",
+            "display_name": "Contractor and subcontractor costs",
+            "customer_status": "verified_non_applicable",
+            "customer_amount": "0.00",
+            "customer_ratio": "0E-8",
+            "peer_mean_ratio": "0E-8",
+            "peer_median_ratio": "0E-8",
+            "peer_first_quartile": "0E-8",
+            "peer_third_quartile": "0E-8",
+            "peer_iqr": "0E-8",
+            "contribution": "0E-8",
+            "absolute_ratio_difference": "0E-8",
+            "relative_difference": null,
+            "monetary_equivalent": "0.00",
+            "reliability": "low"
+          },
+          {
+            "category_id": "materials",
+            "display_name": "Materials and supplies",
+            "customer_status": "verified_non_applicable",
+            "customer_amount": "0.00",
+            "customer_ratio": "0E-8",
+            "peer_mean_ratio": "0E-8",
+            "peer_median_ratio": "0E-8",
+            "peer_first_quartile": "0E-8",
+            "peer_third_quartile": "0E-8",
+            "peer_iqr": "0E-8",
+            "contribution": "0E-8",
+            "absolute_ratio_difference": "0E-8",
+            "relative_difference": null,
+            "monetary_equivalent": "0.00",
+            "reliability": "low"
+          },
+          {
+            "category_id": "utilities",
+            "display_name": "Energy and utilities",
+            "customer_status": "verified_non_applicable",
+            "customer_amount": "0.00",
+            "customer_ratio": "0E-8",
+            "peer_mean_ratio": "0E-8",
+            "peer_median_ratio": "0E-8",
+            "peer_first_quartile": "0E-8",
+            "peer_third_quartile": "0E-8",
+            "peer_iqr": "0E-8",
+            "contribution": "0E-8",
+            "absolute_ratio_difference": "0E-8",
+            "relative_difference": null,
+            "monetary_equivalent": "0.00",
+            "reliability": "low"
+          }
+        ]
+      },
+      "above": {
+        "benchmark": {
+          "statement_id": "SME-004-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "2000000.00",
+          "customer_ebitda": "100000.00",
+          "customer_margin": "0.05000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.11102439",
+          "supplementary_statistics": {
+            "median_margin": "0.12000000",
+            "first_quartile": "0.04950000",
+            "third_quartile": "0.18260000",
+            "interquartile_range": "0.13310000"
+          },
+          "selected_turnover_tolerance": "0.25",
+          "peer_count": 41,
+          "reliability": "low_sensitivity",
+          "limitations": [],
+          "preliminary_detailed_pnl_eligible": true,
+          "capability": "full_attribution",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "0.06102439",
+          "manual_simulation_available": true
+        },
+        "expenses": [
+          {
+            "category_id": "staff",
+            "display_name": "Staff costs",
+            "customer_status": "observed_positive",
+            "customer_amount": "700000.00",
+            "customer_ratio": "0.35000000",
+            "peer_mean_ratio": "0.30860524",
+            "peer_median_ratio": "0.30293520",
+            "peer_first_quartile": "0.28076556",
+            "peer_third_quartile": "0.33797089",
+            "peer_iqr": "0.05720534",
+            "contribution": "0.04139476",
+            "absolute_ratio_difference": "0.04139476",
+            "relative_difference": "0.13413498",
+            "monetary_equivalent": "82789.51",
+            "reliability": "low"
+          },
+          {
+            "category_id": "fuel",
+            "display_name": "Fuel",
+            "customer_status": "observed_positive",
+            "customer_amount": "440000.00",
+            "customer_ratio": "0.22000000",
+            "peer_mean_ratio": "0.20169266",
+            "peer_median_ratio": "0.20500671",
+            "peer_first_quartile": "0.17849275",
+            "peer_third_quartile": "0.22315715",
+            "peer_iqr": "0.04466440",
+            "contribution": "0.01830734",
+            "absolute_ratio_difference": "0.01830734",
+            "relative_difference": "0.09076851",
+            "monetary_equivalent": "36614.68",
+            "reliability": "low"
+          },
+          {
+            "category_id": "other",
+            "display_name": "Other operating expenses",
+            "customer_status": "observed_positive",
+            "customer_amount": "320000.00",
+            "customer_ratio": "0.16000000",
+            "peer_mean_ratio": "0.14193221",
+            "peer_median_ratio": "0.14217071",
+            "peer_first_quartile": "0.12641924",
+            "peer_third_quartile": "0.15561827",
+            "peer_iqr": "0.02919903",
+            "contribution": "0.01806779",
+            "absolute_ratio_difference": "0.01806779",
+            "relative_difference": "0.12729870",
+            "monetary_equivalent": "36135.57",
+            "reliability": "low"
+          },
+          {
+            "category_id": "premises",
+            "display_name": "Premises",
+            "customer_status": "observed_positive",
+            "customer_amount": "140000.00",
+            "customer_ratio": "0.07000000",
+            "peer_mean_ratio": "0.06256262",
+            "peer_median_ratio": "0.06021540",
+            "peer_first_quartile": "0.05301632",
+            "peer_third_quartile": "0.06988199",
+            "peer_iqr": "0.01686567",
+            "contribution": "0.00743738",
+            "absolute_ratio_difference": "0.00743738",
+            "relative_difference": "0.11887906",
+            "monetary_equivalent": "14874.77",
+            "reliability": "low"
+          }
+        ]
+      },
+      "below": {
+        "benchmark": {
+          "statement_id": "SME-004-2026",
+          "period_start": "2025-04-01",
+          "period_end": "2026-03-31",
+          "customer_turnover": "2000000.00",
+          "customer_ebitda": "100000.00",
+          "customer_margin": "0.05000000",
+          "availability": "mean_available",
+          "selected_method": "arithmetic_mean",
+          "benchmark_margin": "0.11102439",
+          "supplementary_statistics": {
+            "median_margin": "0.12000000",
+            "first_quartile": "0.04950000",
+            "third_quartile": "0.18260000",
+            "interquartile_range": "0.13310000"
+          },
+          "selected_turnover_tolerance": "0.25",
+          "peer_count": 41,
+          "reliability": "low_sensitivity",
+          "limitations": [],
+          "preliminary_detailed_pnl_eligible": true,
+          "capability": "full_attribution",
+          "policy_version": "6.4.0",
+          "minimum_peer_count": 20,
+          "margin_gap": "0.06102439",
+          "manual_simulation_available": true
+        },
+        "expenses": [
+          {
+            "category_id": "maintenance",
+            "display_name": "Vehicle and equipment maintenance",
+            "customer_status": "observed_positive",
+            "customer_amount": "200000.00",
+            "customer_ratio": "0.10000000",
+            "peer_mean_ratio": "0.11377425",
+            "peer_median_ratio": "0.11285522",
+            "peer_first_quartile": "0.09940321",
+            "peer_third_quartile": "0.12507059",
+            "peer_iqr": "0.02566738",
+            "contribution": "-0.01377425",
+            "absolute_ratio_difference": "0.01377425",
+            "relative_difference": "-0.12106650",
+            "monetary_equivalent": "-27548.50",
+            "reliability": "low"
+          },
+          {
+            "category_id": "insurance",
+            "display_name": "Insurance",
+            "customer_status": "observed_positive",
+            "customer_amount": "100000.00",
+            "customer_ratio": "0.05000000",
+            "peer_mean_ratio": "0.06040863",
+            "peer_median_ratio": "0.05861331",
+            "peer_first_quartile": "0.05117998",
+            "peer_third_quartile": "0.06896293",
+            "peer_iqr": "0.01778295",
+            "contribution": "-0.01040863",
+            "absolute_ratio_difference": "0.01040863",
+            "relative_difference": "-0.17230369",
+            "monetary_equivalent": "-20817.26",
+            "reliability": "low"
+          }
+        ]
+      },
+      "manual": {
+        "statement_id": "SME-004-2026",
+        "scenario": "manual",
+        "availability": "available",
+        "limitations": [],
+        "assumptions": {
+          "turnover_unchanged": true,
+          "other_expenses_unchanged": true,
+          "implementation_costs_included": false,
+          "indirect_financial_or_operational_effects_included": false,
+          "hypothetical": true,
+          "forecast": false,
+          "achievable_savings_guaranteed": false
+        },
+        "result": {
+          "expenses": [
+            {
+              "category_id": "fuel",
+              "original_expense": "440000.00",
+              "hypothetical_expense": "396000.00",
+              "expense_reduction": "44000.00",
+              "reduction_percentage": "0.10000000"
+            }
+          ],
+          "total_expense_reduction": "44000.00",
+          "original_ebitda": "100000.00",
+          "hypothetical_ebitda": "144000.00",
+          "original_margin": "0.05000000",
+          "hypothetical_margin": "0.07200000",
+          "margin_improvement": "0.02200000",
+          "remaining_signed_gap": "0.03902439"
+        }
+      },
+      "manual_combined": {
+        "statement_id": "SME-004-2026",
+        "scenario": "manual",
+        "availability": "available",
+        "limitations": [],
+        "assumptions": {
+          "turnover_unchanged": true,
+          "other_expenses_unchanged": true,
+          "implementation_costs_included": false,
+          "indirect_financial_or_operational_effects_included": false,
+          "hypothetical": true,
+          "forecast": false,
+          "achievable_savings_guaranteed": false
+        },
+        "result": {
+          "expenses": [
+            {
+              "category_id": "fuel",
+              "original_expense": "440000.00",
+              "hypothetical_expense": "396000.00",
+              "expense_reduction": "44000.00",
+              "reduction_percentage": "0.10000000"
+            },
+            {
+              "category_id": "staff",
+              "original_expense": "700000.00",
+              "hypothetical_expense": "665000.00",
+              "expense_reduction": "35000.00",
+              "reduction_percentage": "0.05000000"
+            }
+          ],
+          "total_expense_reduction": "79000.00",
+          "original_ebitda": "100000.00",
+          "hypothetical_ebitda": "179000.00",
+          "original_margin": "0.05000000",
+          "hypothetical_margin": "0.08950000",
+          "margin_improvement": "0.03950000",
+          "remaining_signed_gap": "0.02152439"
+        }
+      },
+      "reference": {
+        "statement_id": "SME-004-2026",
+        "scenario": "benchmark_reference",
+        "availability": "available",
+        "limitations": [],
+        "assumptions": {
+          "turnover_unchanged": true,
+          "other_expenses_unchanged": true,
+          "implementation_costs_included": false,
+          "indirect_financial_or_operational_effects_included": false,
+          "hypothetical": true,
+          "forecast": false,
+          "achievable_savings_guaranteed": false
+        },
+        "result": {
+          "expenses": [
+            {
+              "category_id": "fuel",
+              "original_expense": "440000.00",
+              "hypothetical_expense": "403385.32",
+              "expense_reduction": "36614.68",
+              "reduction_percentage": "0.08321519"
+            }
+          ],
+          "total_expense_reduction": "36614.68",
+          "original_ebitda": "100000.00",
+          "hypothetical_ebitda": "136614.68",
+          "original_margin": "0.05000000",
+          "hypothetical_margin": "0.06830734",
+          "margin_improvement": "0.01830734",
+          "remaining_signed_gap": "0.04271705"
+        }
+      }
+    }
+  }
+}

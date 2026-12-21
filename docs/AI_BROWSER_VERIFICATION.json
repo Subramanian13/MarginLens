@@ -1,0 +1,3376 @@
+{
+  "initial": {
+    "browser": "159.0.8154.110",
+    "checks": {
+      "Meridian automatic overview": {
+        "status": "passed"
+      },
+      "Meridian staff expense explanation": {
+        "status": "failed",
+        "error": "locator.waitFor: Timeout 12000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('region', { name: 'Expense insight' }).getByText('Your ratio', { exact: true }).first() to be visible\u001b[22m\n\u001b[2m    28 \u00d7 locator resolved to hidden <dt>Your ratio</dt>\u001b[22m\n"
+      },
+      "Meridian staff investigation": {
+        "status": "passed"
+      },
+      "Meridian hypothetical fuel scenario": {
+        "status": "failed",
+        "error": "locator.waitFor: Timeout 39500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Ask MarginLens' }).locator('.assistant-message').nth(1) to be visible\u001b[22m\n"
+      },
+      "Memory proposal and explicit confirmation": {
+        "status": "passed"
+      },
+      "Investigation uses newly confirmed context": {
+        "status": "passed"
+      },
+      "Scenario switch during pending AI request": {
+        "status": "passed"
+      },
+      "Atlas above-benchmark overview": {
+        "status": "passed"
+      },
+      "Oakfield missing P&L": {
+        "status": "passed"
+      },
+      "Summit insufficient peers and manual simulation": {
+        "status": "passed"
+      },
+      "AI disabled and keyboard focus": {
+        "status": "passed"
+      }
+    },
+    "responses": [
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/overview",
+        "http": 200,
+        "request": {},
+        "duration_ms": 13296,
+        "body": {
+          "request_id": "e514c6ec-5a51-44af-831d-0450098809bc",
+          "interaction": "overview",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "e514c6ec-5a51-44af-831d-0450098809bc",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "overview",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "Your EBITDA margin was 5.00%, which was 6.10 percentage points below the peer average. Staff costs were the largest of the expense differences shown.",
+            "verified_observations": [
+              {
+                "text": "For the year ended 31 March 2026, turnover was \u00a32,000,000.00 and EBITDA was \u00a3100,000.00, giving an EBITDA margin of 5.00%.",
+                "topic": "summary",
+                "evidence_refs": [
+                  "E1"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "turnover",
+                    "value": "2000000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda",
+                    "value": "100000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda_margin",
+                    "value": "0.05000000",
+                    "unit": "ratio"
+                  }
+                ]
+              },
+              {
+                "text": "The average EBITDA margin across 41 peers was 11.10%. The peer-minus-your-margin gap was +6.10 pp, equivalent to \u00a3122,048.78 at your turnover. That figure measures the gap; it is not a saving.",
+                "topic": "benchmark",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_count",
+                    "value": "41",
+                    "unit": "count"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_margin",
+                    "value": "0.11102439",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "gap_peer_minus_customer",
+                    "value": "0.06102439",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "gap_equivalent",
+                    "value": "122048.78",
+                    "unit": "GBP"
+                  }
+                ]
+              },
+              {
+                "text": "As a share of turnover, staff (+4.14 pp), fuel (+1.83 pp) and other costs (+1.81 pp) were higher than peers, while maintenance (\u22121.38 pp) was lower. Across all expense categories, higher cost shares widened the margin gap by +8.52 pp, partly offset by \u22122.42 pp from lower cost shares.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E4"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "staff.contribution",
+                    "value": "0.04139476",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "fuel.contribution",
+                    "value": "0.01830734",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "other.contribution",
+                    "value": "0.01806779",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "maintenance.contribution",
+                    "value": "-0.01377425",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "all_positive_contributions",
+                    "value": "0.08520727",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "all_negative_contributions",
+                    "value": "-0.02418288",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "The peer average is a comparison, not a target. The expense breakdown shows where the accounting differences sit, not why they arose or whether costs could be reduced.",
+                "evidence_refs": [
+                  "E3",
+                  "E4"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "2000000.00",
+                  "unit": "GBP",
+                  "display": "\u00a32,000,000.00"
+                },
+                "ebitda": {
+                  "value": "100000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3100,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.05000000",
+                  "unit": "ratio",
+                  "display": "5.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "benchmark",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "peer_margin": {
+                  "value": "0.11102439",
+                  "unit": "ratio",
+                  "display": "11.10%"
+                },
+                "peer_count": {
+                  "value": "41",
+                  "unit": "count",
+                  "display": "41"
+                },
+                "turnover_tolerance": {
+                  "value": "0.25",
+                  "unit": "ratio",
+                  "display": "25.00%"
+                },
+                "gap_peer_minus_customer": {
+                  "value": "0.06102439",
+                  "unit": "ratio_delta",
+                  "display": "+6.10 pp"
+                },
+                "gap_equivalent": {
+                  "value": "122048.78",
+                  "unit": "GBP",
+                  "display": "\u00a3122,048.78"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "reliability": "low_sensitivity",
+                "limitations": []
+              },
+              "reference": "E3"
+            },
+            {
+              "kind": "expense_breakdown",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "all_positive_contributions": {
+                  "value": "0.08520727",
+                  "unit": "ratio_delta",
+                  "display": "+8.52 pp"
+                },
+                "all_negative_contributions": {
+                  "value": "-0.02418288",
+                  "unit": "ratio_delta",
+                  "display": "-2.42 pp"
+                },
+                "staff.customer_ratio": {
+                  "value": "0.35000000",
+                  "unit": "ratio",
+                  "display": "35.00%"
+                },
+                "staff.peer_ratio": {
+                  "value": "0.30860524",
+                  "unit": "ratio",
+                  "display": "30.86%"
+                },
+                "staff.contribution": {
+                  "value": "0.04139476",
+                  "unit": "ratio_delta",
+                  "display": "+4.14 pp"
+                },
+                "fuel.customer_ratio": {
+                  "value": "0.22000000",
+                  "unit": "ratio",
+                  "display": "22.00%"
+                },
+                "fuel.peer_ratio": {
+                  "value": "0.20169266",
+                  "unit": "ratio",
+                  "display": "20.17%"
+                },
+                "fuel.contribution": {
+                  "value": "0.01830734",
+                  "unit": "ratio_delta",
+                  "display": "+1.83 pp"
+                },
+                "maintenance.customer_ratio": {
+                  "value": "0.10000000",
+                  "unit": "ratio",
+                  "display": "10.00%"
+                },
+                "maintenance.peer_ratio": {
+                  "value": "0.11377425",
+                  "unit": "ratio",
+                  "display": "11.38%"
+                },
+                "maintenance.contribution": {
+                  "value": "-0.01377425",
+                  "unit": "ratio_delta",
+                  "display": "-1.38 pp"
+                },
+                "other.customer_ratio": {
+                  "value": "0.16000000",
+                  "unit": "ratio",
+                  "display": "16.00%"
+                },
+                "other.peer_ratio": {
+                  "value": "0.14193221",
+                  "unit": "ratio",
+                  "display": "14.19%"
+                },
+                "other.contribution": {
+                  "value": "0.01806779",
+                  "unit": "ratio_delta",
+                  "display": "+1.81 pp"
+                }
+              },
+              "details": {
+                "categories": [
+                  {
+                    "category_id": "staff",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "fuel",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "maintenance",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "other",
+                    "status": "observed_positive"
+                  }
+                ],
+                "method": "arithmetic_mean",
+                "contribution_totals_cover_all_categories": true,
+                "contribution_sign": "customer expense ratio minus peer expense ratio",
+                "categories_are_a_subset": true
+              },
+              "reference": "E4"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/expense",
+        "http": 200,
+        "request": {
+          "category_id": "staff"
+        },
+        "duration_ms": 9932,
+        "body": {
+          "request_id": "7f60955f-05f3-43f4-bc94-6109222195bd",
+          "interaction": "expense",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "7f60955f-05f3-43f4-bc94-6109222195bd",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "expense",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "Staff costs took a larger share of turnover than the peer average. The comparison shows the size of the gap, not what caused it or what you could save.",
+            "verified_observations": [
+              {
+                "text": "Staff costs were \u00a3700,000.00, or 35.00% of turnover, compared with a peer mean of 30.86%. Your share was also above the peer upper quartile of 33.80%.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "customer_amount",
+                    "value": "700000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "customer_ratio",
+                    "value": "0.35000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_mean_ratio",
+                    "value": "0.30860524",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_q3_ratio",
+                    "value": "0.33797089",
+                    "unit": "ratio"
+                  }
+                ]
+              },
+              {
+                "text": "The staff cost gap was +4.14 pp against the peer mean, equivalent to \u00a382,789.51 at your turnover. That is an accounting comparison, not a saving or evidence of inefficiency. The peer mean is a reference, not a target.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "contribution",
+                    "value": "0.04139476",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "monetary_equivalent",
+                    "value": "82789.51",
+                    "unit": "GBP"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [
+              {
+                "description": "If drivers were directly employed, their pay might sit in staff costs while businesses that outsource driving might record it elsewhere. That could explain part of the gap.",
+                "status": "unverified",
+                "supporting_context_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "information_needed": "Confirm how drivers were engaged during the period and check whether outsourced driving costs are classified separately in the aggregate peer comparison."
+              }
+            ],
+            "suggested_actions": [],
+            "follow_up_question": "During the period, were drivers directly employed, contracted, or a mix of both?",
+            "limitations": [
+              {
+                "description": "The driver employment model comes from unconfirmed synthetic context. The expense comparison does not establish the operational cause of the gap.",
+                "evidence_refs": [
+                  "E3",
+                  "E4"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "expense_details",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "customer_amount": {
+                  "value": "700000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3700,000.00"
+                },
+                "customer_ratio": {
+                  "value": "0.35000000",
+                  "unit": "ratio",
+                  "display": "35.00%"
+                },
+                "peer_mean_ratio": {
+                  "value": "0.30860524",
+                  "unit": "ratio",
+                  "display": "30.86%"
+                },
+                "peer_median_ratio": {
+                  "value": "0.30293520",
+                  "unit": "ratio",
+                  "display": "30.29%"
+                },
+                "peer_q1_ratio": {
+                  "value": "0.28076556",
+                  "unit": "ratio",
+                  "display": "28.08%"
+                },
+                "peer_q3_ratio": {
+                  "value": "0.33797089",
+                  "unit": "ratio",
+                  "display": "33.80%"
+                },
+                "peer_iqr_ratio": {
+                  "value": "0.05720534",
+                  "unit": "ratio_delta",
+                  "display": "+5.72 pp"
+                },
+                "contribution": {
+                  "value": "0.04139476",
+                  "unit": "ratio_delta",
+                  "display": "+4.14 pp"
+                },
+                "relative_difference": {
+                  "value": "0.13413498",
+                  "unit": "ratio",
+                  "display": "13.41%"
+                },
+                "monetary_equivalent": {
+                  "value": "82789.51",
+                  "unit": "GBP",
+                  "display": "\u00a382,789.51"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "category_id": "staff",
+                "category_name": "Staff costs",
+                "expense_status": "observed_positive",
+                "expense_mean_sensitivity": "low",
+                "limitations": []
+              },
+              "reference": "E3"
+            },
+            {
+              "kind": "context",
+              "source": "synthetic_seeded_context",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "fields": {
+                  "driver_employment_model": {
+                    "value": "directly employed",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fleet_size": {
+                    "value": 22,
+                    "unit": "vehicles",
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fuel_procurement_model": {
+                    "value": "unknown",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unknown",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "vehicle_ownership": {
+                    "value": "owned",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  }
+                },
+                "unavailable_fields": [
+                  "driver_utilisation",
+                  "employee_count",
+                  "employment_model",
+                  "growth_status",
+                  "maintenance_arrangements",
+                  "overtime_months",
+                  "overtime_patterns",
+                  "peak_trading_months",
+                  "premises_arrangement",
+                  "recent_business_changes",
+                  "route_characteristics",
+                  "seasonal_delivery_demand",
+                  "seasonal_demand_patterns",
+                  "vehicle_utilisation"
+                ],
+                "independently_verified": false
+              },
+              "reference": "E4"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/investigation",
+        "http": 200,
+        "request": {
+          "question": "Investigate my staff costs. Explain the difference, which possible causes are unverified, and what evidence would help.",
+          "category_id": "staff",
+          "history": []
+        },
+        "duration_ms": 13118,
+        "body": {
+          "request_id": "b1a642e3-3bc0-4dfb-8349-ee2c52769429",
+          "interaction": "investigation",
+          "status": "limited",
+          "reason": null,
+          "scope": {
+            "request_id": "b1a642e3-3bc0-4dfb-8349-ee2c52769429",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "limited",
+            "summary": "Staff costs were 35.00% of turnover, against a peer mean of 30.86%: a +4.14 pp gap. The accounts show the difference, but not what caused it or whether it reflects inefficiency.",
+            "verified_observations": [
+              {
+                "text": "For the year ended 31 March 2026, staff costs were \u00a3700,000.00, or 35.00% of turnover. The peer mean was 30.86%.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E1",
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "customer_amount",
+                    "value": "700000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "customer_ratio",
+                    "value": "0.35000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_mean_ratio",
+                    "value": "0.30860524",
+                    "unit": "ratio"
+                  }
+                ]
+              },
+              {
+                "text": "The +4.14 pp gap is equivalent to \u00a382,789.51 at your turnover. This is an accounting comparison, not an estimate of savings or a spending target.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "contribution",
+                    "value": "0.04139476",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "monetary_equivalent",
+                    "value": "82789.51",
+                    "unit": "GBP"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [
+              {
+                "description": "Your mix of directly employed and subcontracted drivers could affect how much labour spend appears under staff costs. The note suggesting direct employment is synthetic and unconfirmed; peer staffing practices are not established.",
+                "status": "unverified",
+                "supporting_context_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "information_needed": "Confirm the driver staffing mix for the period and reconcile payroll and subcontractor invoices to the accounts. Any peer comparison of combined labour costs would need a like-for-like aggregate reference."
+              },
+              {
+                "description": "Higher pay rates, more paid hours or overtime could account for some of the gap.",
+                "status": "unverified",
+                "supporting_context_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "information_needed": "Review monthly payroll by role, separating headcount, base rates, regular hours, overtime and employer costs."
+              },
+              {
+                "description": "Turnover may have been lower in some months without a matching fall in staffing costs, pushing up the annual staff-cost ratio.",
+                "status": "unverified",
+                "supporting_context_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "information_needed": "Compare monthly turnover, payroll, paid driver hours and completed jobs to see whether the ratio rose in quieter months."
+              }
+            ],
+            "suggested_actions": [
+              {
+                "description": "Start by reconciling monthly payroll and contractor spend to the accounts, then compare paid hours and payroll with monthly turnover and completed jobs.",
+                "action_type": "investigation",
+                "evidence_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "conditions": [
+                  "Use records from the same accounting period and check how labour costs are classified before drawing conclusions."
+                ]
+              }
+            ],
+            "follow_up_question": "How did you split driver work between employees and subcontractors during the period?",
+            "limitations": [
+              {
+                "description": "The evidence does not confirm staffing arrangements, headcount, overtime patterns or driver utilisation. The aggregate benchmark shows the size of the gap, not its operational cause.",
+                "evidence_refs": [
+                  "E3",
+                  "E4"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "2000000.00",
+                  "unit": "GBP",
+                  "display": "\u00a32,000,000.00"
+                },
+                "ebitda": {
+                  "value": "100000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3100,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.05000000",
+                  "unit": "ratio",
+                  "display": "5.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "expense_details",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "customer_amount": {
+                  "value": "700000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3700,000.00"
+                },
+                "customer_ratio": {
+                  "value": "0.35000000",
+                  "unit": "ratio",
+                  "display": "35.00%"
+                },
+                "peer_mean_ratio": {
+                  "value": "0.30860524",
+                  "unit": "ratio",
+                  "display": "30.86%"
+                },
+                "peer_median_ratio": {
+                  "value": "0.30293520",
+                  "unit": "ratio",
+                  "display": "30.29%"
+                },
+                "peer_q1_ratio": {
+                  "value": "0.28076556",
+                  "unit": "ratio",
+                  "display": "28.08%"
+                },
+                "peer_q3_ratio": {
+                  "value": "0.33797089",
+                  "unit": "ratio",
+                  "display": "33.80%"
+                },
+                "peer_iqr_ratio": {
+                  "value": "0.05720534",
+                  "unit": "ratio_delta",
+                  "display": "+5.72 pp"
+                },
+                "contribution": {
+                  "value": "0.04139476",
+                  "unit": "ratio_delta",
+                  "display": "+4.14 pp"
+                },
+                "relative_difference": {
+                  "value": "0.13413498",
+                  "unit": "ratio",
+                  "display": "13.41%"
+                },
+                "monetary_equivalent": {
+                  "value": "82789.51",
+                  "unit": "GBP",
+                  "display": "\u00a382,789.51"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "category_id": "staff",
+                "category_name": "Staff costs",
+                "expense_status": "observed_positive",
+                "expense_mean_sensitivity": "low",
+                "limitations": []
+              },
+              "reference": "E3"
+            },
+            {
+              "kind": "context",
+              "source": "synthetic_seeded_context",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "fields": {
+                  "driver_employment_model": {
+                    "value": "directly employed",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fleet_size": {
+                    "value": 22,
+                    "unit": "vehicles",
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fuel_procurement_model": {
+                    "value": "unknown",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unknown",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "vehicle_ownership": {
+                    "value": "owned",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  }
+                },
+                "unavailable_fields": [
+                  "driver_utilisation",
+                  "employee_count",
+                  "employment_model",
+                  "growth_status",
+                  "maintenance_arrangements",
+                  "overtime_months",
+                  "overtime_patterns",
+                  "peak_trading_months",
+                  "premises_arrangement",
+                  "recent_business_changes",
+                  "route_characteristics",
+                  "seasonal_delivery_demand",
+                  "seasonal_demand_patterns",
+                  "vehicle_utilisation"
+                ],
+                "independently_verified": false
+              },
+              "reference": "E4"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/investigation",
+        "http": 502,
+        "request": {
+          "question": "Using the hypothetical simulation, what happens to EBITDA and margin if I reduce fuel expenses by 10% at unchanged turnover?",
+          "category_id": "staff",
+          "history": [
+            {
+              "question": "Investigate my staff costs. Explain the difference, which possible causes are unverified, and what evidence would help.",
+              "summary": "Staff costs were 35.00% of turnover, against a peer mean of 30.86%: a +4.14 pp gap. The accounts show the difference, but not what caused it or whether it reflects inefficiency."
+            }
+          ]
+        },
+        "duration_ms": 10944,
+        "body": {
+          "request_id": "67d0992e-e4d7-44d7-b4d8-fb3d56292772",
+          "interaction": "investigation",
+          "status": "unavailable",
+          "reason": "simulation_assumptions_missing",
+          "scope": {
+            "request_id": "67d0992e-e4d7-44d7-b4d8-fb3d56292772",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": null,
+          "evidence": []
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/memory/proposals/extract",
+        "http": 200,
+        "request": {
+          "message": "We started outsourcing half our drivers on 1 October 2025.",
+          "statement_id": "SME-004-2026"
+        },
+        "duration_ms": 2494,
+        "body": {
+          "status": "proposed",
+          "proposals": [
+            {
+              "proposal_id": "cb325404d2d049f9b1bc81d0de13c48b",
+              "company_id": "SME-004",
+              "statement_id": "SME-004-2026",
+              "field": "driver_employment_model",
+              "proposed": {
+                "fact": {
+                  "value": "partially_outsourced",
+                  "unit": null,
+                  "effective_from": "2025-10-01",
+                  "effective_until": null
+                },
+                "intent": "change",
+                "clarification_required": false,
+                "requires_effective_dates": false
+              },
+              "source_message_ref": "24e7ee9cd8cd4f2093c381134e3505bc",
+              "existing": {
+                "context_id": "SME-004-driver_employment_model",
+                "field": "driver_employment_model",
+                "value": "directly employed",
+                "value_type": "choice",
+                "unit": null,
+                "source": "synthetic_demo_supplement",
+                "confirmation_status": "unconfirmed",
+                "effective_from": "2025-04-01",
+                "effective_until": null,
+                "recorded_at": "2026-12-18T23:27:45.390927Z",
+                "updated_at": "2026-12-18T23:27:45.390927Z",
+                "state": "active",
+                "revision_kind": "recorded",
+                "supersedes_id": null
+              },
+              "status": "pending",
+              "expires_at": "2026-12-25T23:30:32.447052Z",
+              "confirmed_context_id": null
+            }
+          ],
+          "limitations": []
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/memory/proposals/confirm",
+        "http": 200,
+        "request": {
+          "confirm": true,
+          "proposals": [
+            {
+              "proposal_id": "cb325404d2d049f9b1bc81d0de13c48b"
+            }
+          ]
+        },
+        "duration_ms": 19,
+        "body": [
+          {
+            "proposal_id": "cb325404d2d049f9b1bc81d0de13c48b",
+            "fact": {
+              "context_id": "8f0c42db74bd4e0bb26b878d6c547e49",
+              "field": "driver_employment_model",
+              "value": "partially_outsourced",
+              "value_type": "choice",
+              "unit": null,
+              "source": "customer_reported",
+              "confirmation_status": "confirmed",
+              "effective_from": "2025-10-01",
+              "effective_until": null,
+              "recorded_at": "2026-12-18T23:30:32.991290Z",
+              "updated_at": "2026-12-18T23:30:32.991290Z",
+              "state": "active",
+              "revision_kind": "change",
+              "supersedes_id": "SME-004-driver_employment_model"
+            },
+            "replayed": false
+          }
+        ]
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/investigation",
+        "http": 200,
+        "request": {
+          "question": "Use my business context to explain how the way I employed drivers changed during the selected financial year. Distinguish what I confirmed from earlier synthetic context, and don't assume this caused a profit gap.",
+          "category_id": "staff",
+          "history": [
+            {
+              "question": "Investigate my staff costs. Explain the difference, which possible causes are unverified, and what evidence would help.",
+              "summary": "Staff costs were 35.00% of turnover, against a peer mean of 30.86%: a +4.14 pp gap. The accounts show the difference, but not what caused it or whether it reflects inefficiency."
+            }
+          ]
+        },
+        "duration_ms": 6495,
+        "body": {
+          "request_id": "f7257601-f543-4148-a4a8-f8ceb6cb6ea4",
+          "interaction": "investigation",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "f7257601-f543-4148-a4a8-f8ceb6cb6ea4",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "You confirmed a change to partial driver outsourcing from 1 October 2025. The earlier record of direct employment was synthetic and unconfirmed, so it does not establish how you employed drivers before the change.",
+            "verified_observations": [
+              {
+                "text": "From 1 April to 30 September 2025, the synthetic demo context listed drivers as directly employed. You did not confirm that entry.",
+                "topic": "context",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": []
+              },
+              {
+                "text": "From 1 October 2025 through the end of the financial year, your recorded driver model was partially outsourced. You confirmed this as a change, not a correction to the earlier entry.",
+                "topic": "context",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": []
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "The October change is self-reported, not independently verified. The context does not establish whether the change contributed to any profit gap.",
+                "evidence_refs": [
+                  "E3"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "context",
+              "source": "customer_business_context",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "fields": {
+                  "driver_employment_model": {
+                    "versions": [
+                      {
+                        "value": "directly employed",
+                        "unit": null,
+                        "source": "synthetic_demo_supplement",
+                        "confirmation_status": "unconfirmed",
+                        "status": "unconfirmed",
+                        "effective_from": "2025-04-01",
+                        "effective_until": "2025-09-30",
+                        "revision_kind": "recorded"
+                      },
+                      {
+                        "value": "partially_outsourced",
+                        "unit": null,
+                        "source": "customer_reported",
+                        "confirmation_status": "confirmed",
+                        "status": "confirmed",
+                        "effective_from": "2025-10-01",
+                        "effective_until": null,
+                        "revision_kind": "change"
+                      }
+                    ]
+                  },
+                  "fleet_size": {
+                    "value": 22,
+                    "unit": "vehicles",
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fuel_procurement_model": {
+                    "value": "unknown",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unknown",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "vehicle_ownership": {
+                    "value": "owned",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  }
+                },
+                "unavailable_fields": [
+                  "driver_utilisation",
+                  "employee_count",
+                  "employment_model",
+                  "growth_status",
+                  "maintenance_arrangements",
+                  "overtime_months",
+                  "overtime_patterns",
+                  "peak_trading_months",
+                  "premises_arrangement",
+                  "recent_business_changes",
+                  "route_characteristics",
+                  "seasonal_delivery_demand",
+                  "seasonal_demand_patterns",
+                  "vehicle_utilisation"
+                ],
+                "independently_verified": false
+              },
+              "reference": "E3"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-001/statements/SME-001-2026/ai/overview",
+        "http": 200,
+        "request": {},
+        "duration_ms": 11606,
+        "body": {
+          "request_id": "02a51eea-f621-4fb3-8c02-751de372676f",
+          "interaction": "overview",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "02a51eea-f621-4fb3-8c02-751de372676f",
+            "company_id": "SME-001",
+            "statement_id": "SME-001-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "overview",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "Your EBITDA margin was above the peer average. Lower fuel and maintenance costs as a share of turnover helped offset higher staff and other costs. This explains the gap in accounting terms, not why the costs differed.",
+            "verified_observations": [
+              {
+                "text": "For the year ended 31 March 2026, turnover was \u00a32,000,000.00 and EBITDA was \u00a3240,000.00, giving an EBITDA margin of 12.00%.",
+                "topic": "summary",
+                "evidence_refs": [
+                  "E1"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "turnover",
+                    "value": "2000000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda",
+                    "value": "240000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda_margin",
+                    "value": "0.12000000",
+                    "unit": "ratio"
+                  }
+                ]
+              },
+              {
+                "text": "The average EBITDA margin across 40 peers was 11.08%. The gap is measured as peer minus your margin: \u22120.92 percentage points means you were ahead, not behind.",
+                "topic": "benchmark",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_count",
+                    "value": "40",
+                    "unit": "count"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_margin",
+                    "value": "0.11080000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "gap_peer_minus_customer",
+                    "value": "-0.00920000",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              },
+              {
+                "text": "Expense contributions are your cost share minus the peer cost share. Other costs (+4.93 pp) and staff (+1.17 pp) were above peers; maintenance (\u22123.46 pp) and fuel (\u22122.22 pp) were below. Across all categories, the below-peer contributions (\u22127.01 pp) more than offset the above-peer contributions (+6.09 pp).",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E4"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "other.contribution",
+                    "value": "0.04926948",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "staff.contribution",
+                    "value": "0.01167963",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "maintenance.contribution",
+                    "value": "-0.03461861",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "fuel.contribution",
+                    "value": "-0.02223498",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "all_negative_contributions",
+                    "value": "-0.07014911",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E4",
+                    "metric": "all_positive_contributions",
+                    "value": "0.06094911",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "The peer average is a comparison, not a target. The expense figures show where cost shares differed, not whether spending was efficient. The named categories are only a subset; the totals cover all categories.",
+                "evidence_refs": [
+                  "E3",
+                  "E4"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "2000000.00",
+                  "unit": "GBP",
+                  "display": "\u00a32,000,000.00"
+                },
+                "ebitda": {
+                  "value": "240000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3240,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.12000000",
+                  "unit": "ratio",
+                  "display": "12.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "benchmark",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "peer_margin": {
+                  "value": "0.11080000",
+                  "unit": "ratio",
+                  "display": "11.08%"
+                },
+                "peer_count": {
+                  "value": "40",
+                  "unit": "count",
+                  "display": "40"
+                },
+                "turnover_tolerance": {
+                  "value": "0.25",
+                  "unit": "ratio",
+                  "display": "25.00%"
+                },
+                "gap_peer_minus_customer": {
+                  "value": "-0.00920000",
+                  "unit": "ratio_delta",
+                  "display": "-0.92 pp"
+                },
+                "gap_equivalent": {
+                  "value": "-18400.00",
+                  "unit": "GBP",
+                  "display": "-\u00a318,400.00"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "reliability": "low_sensitivity",
+                "limitations": []
+              },
+              "reference": "E3"
+            },
+            {
+              "kind": "expense_breakdown",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "all_positive_contributions": {
+                  "value": "0.06094911",
+                  "unit": "ratio_delta",
+                  "display": "+6.09 pp"
+                },
+                "all_negative_contributions": {
+                  "value": "-0.07014911",
+                  "unit": "ratio_delta",
+                  "display": "-7.01 pp"
+                },
+                "staff.customer_ratio": {
+                  "value": "0.32000000",
+                  "unit": "ratio",
+                  "display": "32.00%"
+                },
+                "staff.peer_ratio": {
+                  "value": "0.30832037",
+                  "unit": "ratio",
+                  "display": "30.83%"
+                },
+                "staff.contribution": {
+                  "value": "0.01167963",
+                  "unit": "ratio_delta",
+                  "display": "+1.17 pp"
+                },
+                "fuel.customer_ratio": {
+                  "value": "0.18000000",
+                  "unit": "ratio",
+                  "display": "18.00%"
+                },
+                "fuel.peer_ratio": {
+                  "value": "0.20223498",
+                  "unit": "ratio",
+                  "display": "20.22%"
+                },
+                "fuel.contribution": {
+                  "value": "-0.02223498",
+                  "unit": "ratio_delta",
+                  "display": "-2.22 pp"
+                },
+                "maintenance.customer_ratio": {
+                  "value": "0.08000000",
+                  "unit": "ratio",
+                  "display": "8.00%"
+                },
+                "maintenance.peer_ratio": {
+                  "value": "0.11461861",
+                  "unit": "ratio",
+                  "display": "11.46%"
+                },
+                "maintenance.contribution": {
+                  "value": "-0.03461861",
+                  "unit": "ratio_delta",
+                  "display": "-3.46 pp"
+                },
+                "other.customer_ratio": {
+                  "value": "0.19000000",
+                  "unit": "ratio",
+                  "display": "19.00%"
+                },
+                "other.peer_ratio": {
+                  "value": "0.14073052",
+                  "unit": "ratio",
+                  "display": "14.07%"
+                },
+                "other.contribution": {
+                  "value": "0.04926948",
+                  "unit": "ratio_delta",
+                  "display": "+4.93 pp"
+                }
+              },
+              "details": {
+                "categories": [
+                  {
+                    "category_id": "staff",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "fuel",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "maintenance",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "other",
+                    "status": "observed_positive"
+                  }
+                ],
+                "method": "arithmetic_mean",
+                "contribution_totals_cover_all_categories": true,
+                "contribution_sign": "customer expense ratio minus peer expense ratio",
+                "categories_are_a_subset": true
+              },
+              "reference": "E4"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-002/statements/SME-002-2026/ai/overview",
+        "http": 200,
+        "request": {},
+        "duration_ms": 16339,
+        "body": {
+          "request_id": "4ccb54f2-a23b-484a-821e-546438025984",
+          "interaction": "overview",
+          "status": "limited",
+          "reason": null,
+          "scope": {
+            "request_id": "4ccb54f2-a23b-484a-821e-546438025984",
+            "company_id": "SME-002",
+            "statement_id": "SME-002-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "overview",
+            "capability": "margin_only",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "limited",
+            "summary": "Your EBITDA margin was 10.00%, slightly above the peer average. The peer group was selected using a wider turnover range, and the available figures do not show what drove the gap.",
+            "verified_observations": [
+              {
+                "text": "For the year ended 31 March 2026, turnover was \u00a33,000,000.00 and EBITDA was \u00a3300,000.00. Your EBITDA margin was 10.00%.",
+                "topic": "summary",
+                "evidence_refs": [
+                  "E1"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "turnover",
+                    "value": "3000000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda",
+                    "value": "300000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda_margin",
+                    "value": "0.10000000",
+                    "unit": "ratio"
+                  }
+                ]
+              },
+              {
+                "text": "The average EBITDA margin across 61 peers was 9.56%. The gap was -0.44 pp (peer average minus your margin), so your margin was higher. The peer average is a reference, not a target.",
+                "topic": "benchmark",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_count",
+                    "value": "61",
+                    "unit": "count"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_margin",
+                    "value": "0.09556393",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "gap_peer_minus_customer",
+                    "value": "-0.00443607",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "The turnover range was widened to select peers, so the comparison is less closely matched by business size.",
+                "evidence_refs": [
+                  "E2",
+                  "E3"
+                ]
+              },
+              {
+                "description": "A detailed profit and loss statement is unavailable, so this overview cannot show which expenses contributed to the margin gap.",
+                "evidence_refs": [
+                  "E1",
+                  "E2"
+                ]
+              },
+              {
+                "description": "What-if simulations are not available in this overview.",
+                "evidence_refs": [
+                  "E2"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "3000000.00",
+                  "unit": "GBP",
+                  "display": "\u00a33,000,000.00"
+                },
+                "ebitda": {
+                  "value": "300000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3300,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.10000000",
+                  "unit": "ratio",
+                  "display": "10.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": false,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "limitations",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "capability": "margin_only",
+                "benchmark_available": true,
+                "detailed_pnl_available": false,
+                "manual_simulation_available": false,
+                "reliability": "low_sensitivity",
+                "limitations": [
+                  "CUSTOMER_PNL_UNAVAILABLE",
+                  "EXPANDED_TURNOVER_TOLERANCE"
+                ]
+              },
+              "reference": "E2"
+            },
+            {
+              "kind": "benchmark",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "peer_margin": {
+                  "value": "0.09556393",
+                  "unit": "ratio",
+                  "display": "9.56%"
+                },
+                "peer_count": {
+                  "value": "61",
+                  "unit": "count",
+                  "display": "61"
+                },
+                "turnover_tolerance": {
+                  "value": "0.50",
+                  "unit": "ratio",
+                  "display": "50.00%"
+                },
+                "gap_peer_minus_customer": {
+                  "value": "-0.00443607",
+                  "unit": "ratio_delta",
+                  "display": "-0.44 pp"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "reliability": "low_sensitivity",
+                "limitations": [
+                  "EXPANDED_TURNOVER_TOLERANCE"
+                ]
+              },
+              "reference": "E3"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-003/statements/SME-003-2026/ai/overview",
+        "http": 200,
+        "request": {},
+        "duration_ms": 6813,
+        "body": {
+          "request_id": "3ce5817f-6520-46ae-8f62-d47cf2f06717",
+          "interaction": "overview",
+          "status": "limited",
+          "reason": null,
+          "scope": {
+            "request_id": "3ce5817f-6520-46ae-8f62-d47cf2f06717",
+            "company_id": "SME-003",
+            "statement_id": "SME-003-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "overview",
+            "capability": "unavailable",
+            "benchmark_available": false
+          },
+          "answer": {
+            "status": "limited",
+            "summary": "Your business reported a positive EBITDA margin of 14.00% for the year ended 31 March 2026. There were too few eligible peers to tell whether that was above or below a personalised benchmark.",
+            "verified_observations": [
+              {
+                "text": "From 1 April 2025 to 31 March 2026, reported turnover was \u00a3800,000.00 and reported EBITDA was \u00a3112,000.00.",
+                "topic": "summary",
+                "evidence_refs": [
+                  "E1"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "turnover",
+                    "value": "800000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda",
+                    "value": "112000.00",
+                    "unit": "GBP"
+                  }
+                ]
+              },
+              {
+                "text": "The reported EBITDA margin of 14.00% means the business was profitable before interest, tax, depreciation and amortisation. It does not show net profit.",
+                "topic": "summary",
+                "evidence_refs": [
+                  "E1"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda_margin",
+                    "value": "0.14000000",
+                    "unit": "ratio"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "There were too few eligible peers to provide a personalised EBITDA margin benchmark, so no above- or below-benchmark gap can be reported.",
+                "evidence_refs": [
+                  "E3"
+                ]
+              },
+              {
+                "description": "Your detailed profit and loss account is available, but too few peers had complete accounts to show how individual expenses compare with peers.",
+                "evidence_refs": [
+                  "E2"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "800000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3800,000.00"
+                },
+                "ebitda": {
+                  "value": "112000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3112,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.14000000",
+                  "unit": "ratio",
+                  "display": "14.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "limitations",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "capability": "unavailable",
+                "benchmark_available": false,
+                "detailed_pnl_available": true,
+                "manual_simulation_available": true,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "COMPLETE_PNL_COHORT_INSUFFICIENT",
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E2"
+            },
+            {
+              "kind": "benchmark",
+              "source": "deterministic_financial_service",
+              "available": false,
+              "metrics": {},
+              "details": {
+                "method": null,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E3"
+            }
+          ]
+        }
+      }
+    ],
+    "captures": [
+      "docs/screenshots/6-9-meridian-overview.png",
+      "docs/screenshots/6-9-meridian-assistant.png",
+      "docs/screenshots/6-9-memory-proposal.png",
+      "docs/screenshots/6-9-business-profile-confirmed.png",
+      "docs/screenshots/6-9-mobile-assistant.png",
+      "docs/screenshots/6-9-atlas-overview.png",
+      "docs/screenshots/6-9-oakfield-limitation.png",
+      "docs/screenshots/6-9-summit-limitation.png",
+      "docs/screenshots/6-9-mobile-overview.png",
+      "docs/screenshots/6-9-ai-unavailable.png"
+    ],
+    "pageErrors": []
+  },
+  "targeted": {
+    "browser": "159.0.8154.110",
+    "checks": {
+      "Meridian staff expense evidence and screenshot": {
+        "status": "passed"
+      },
+      "Meridian hypothetical fuel scenario retry": {
+        "status": "passed"
+      },
+      "Conditional improvement investigation": {
+        "status": "passed"
+      }
+    },
+    "responses": [
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/expense",
+        "http": 200,
+        "request": {
+          "category_id": "staff"
+        },
+        "duration_ms": 9126,
+        "body": {
+          "request_id": "ec7a014f-1922-48ee-b7b5-31a341deace2",
+          "interaction": "expense",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "ec7a014f-1922-48ee-b7b5-31a341deace2",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "expense",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "Staff costs took up a larger share of turnover than the peer average. That shows an accounting difference, not why it arose or whether staffing was inefficient.",
+            "verified_observations": [
+              {
+                "text": "Staff costs were \u00a3700,000.00, or 35.00% of turnover, compared with a peer mean of 30.86%. The contribution shown for staff costs is +4.14 pp: the difference between your staff cost share and the peer mean.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "customer_amount",
+                    "value": "700000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "customer_ratio",
+                    "value": "0.35000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "peer_mean_ratio",
+                    "value": "0.30860524",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "contribution",
+                    "value": "0.04139476",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              },
+              {
+                "text": "At your turnover, the gap is equivalent to \u00a382,789.51. That is not an estimate of savings, and the peer mean is a reference point, not a target.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "monetary_equivalent",
+                    "value": "82789.51",
+                    "unit": "GBP"
+                  }
+                ]
+              },
+              {
+                "text": "You reported a change to partial driver outsourcing from 1 October 2025. This has not been independently verified and does not establish why the staff cost gap arose.",
+                "topic": "context",
+                "evidence_refs": [
+                  "E4"
+                ],
+                "numerical_claims": []
+              }
+            ],
+            "hypotheses": [
+              {
+                "description": "Partial driver outsourcing may have changed which costs were booked under staff costs during the year.",
+                "status": "unverified",
+                "supporting_context_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "information_needed": "Monthly payroll and contractor charges, with their accounting categories, before and after the October change."
+              }
+            ],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "The earlier driver employment model appears only in unconfirmed synthetic data, so it is not treated as fact.",
+                "evidence_refs": [
+                  "E4"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "expense_details",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "customer_amount": {
+                  "value": "700000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3700,000.00"
+                },
+                "customer_ratio": {
+                  "value": "0.35000000",
+                  "unit": "ratio",
+                  "display": "35.00%"
+                },
+                "peer_mean_ratio": {
+                  "value": "0.30860524",
+                  "unit": "ratio",
+                  "display": "30.86%"
+                },
+                "peer_median_ratio": {
+                  "value": "0.30293520",
+                  "unit": "ratio",
+                  "display": "30.29%"
+                },
+                "peer_q1_ratio": {
+                  "value": "0.28076556",
+                  "unit": "ratio",
+                  "display": "28.08%"
+                },
+                "peer_q3_ratio": {
+                  "value": "0.33797089",
+                  "unit": "ratio",
+                  "display": "33.80%"
+                },
+                "peer_iqr_ratio": {
+                  "value": "0.05720534",
+                  "unit": "ratio_delta",
+                  "display": "+5.72 pp"
+                },
+                "contribution": {
+                  "value": "0.04139476",
+                  "unit": "ratio_delta",
+                  "display": "+4.14 pp"
+                },
+                "relative_difference": {
+                  "value": "0.13413498",
+                  "unit": "ratio",
+                  "display": "13.41%"
+                },
+                "monetary_equivalent": {
+                  "value": "82789.51",
+                  "unit": "GBP",
+                  "display": "\u00a382,789.51"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "category_id": "staff",
+                "category_name": "Staff costs",
+                "expense_status": "observed_positive",
+                "expense_mean_sensitivity": "low",
+                "limitations": []
+              },
+              "reference": "E3"
+            },
+            {
+              "kind": "context",
+              "source": "customer_business_context",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "fields": {
+                  "driver_employment_model": {
+                    "versions": [
+                      {
+                        "value": "directly employed",
+                        "unit": null,
+                        "source": "synthetic_demo_supplement",
+                        "confirmation_status": "unconfirmed",
+                        "status": "unconfirmed",
+                        "effective_from": "2025-04-01",
+                        "effective_until": "2025-09-30",
+                        "revision_kind": "recorded"
+                      },
+                      {
+                        "value": "partially_outsourced",
+                        "unit": null,
+                        "source": "customer_reported",
+                        "confirmation_status": "confirmed",
+                        "status": "confirmed",
+                        "effective_from": "2025-10-01",
+                        "effective_until": null,
+                        "revision_kind": "change"
+                      }
+                    ]
+                  },
+                  "fleet_size": {
+                    "value": 22,
+                    "unit": "vehicles",
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fuel_procurement_model": {
+                    "value": "unknown",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unknown",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "vehicle_ownership": {
+                    "value": "owned",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  }
+                },
+                "unavailable_fields": [
+                  "driver_utilisation",
+                  "employee_count",
+                  "employment_model",
+                  "growth_status",
+                  "maintenance_arrangements",
+                  "overtime_months",
+                  "overtime_patterns",
+                  "peak_trading_months",
+                  "premises_arrangement",
+                  "recent_business_changes",
+                  "route_characteristics",
+                  "seasonal_delivery_demand",
+                  "seasonal_demand_patterns",
+                  "vehicle_utilisation"
+                ],
+                "independently_verified": false
+              },
+              "reference": "E4"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/investigation",
+        "http": 200,
+        "request": {
+          "question": "Using the hypothetical simulation, what happens to EBITDA and margin if I reduce fuel expenses by 10% at unchanged turnover? Explain all scenario assumptions and limitations.",
+          "history": []
+        },
+        "duration_ms": 11697,
+        "body": {
+          "request_id": "7a3f95a2-c4b7-4b7a-9d4f-548876766b90",
+          "interaction": "investigation",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "7a3f95a2-c4b7-4b7a-9d4f-548876766b90",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "A 10.00% cut in fuel expenses would raise EBITDA from \u00a3100,000.00 to \u00a3144,000.00 and EBITDA margin from 5.00% to 7.20% (+2.20 pp), at unchanged turnover.",
+            "verified_observations": [
+              {
+                "text": "The simulation reduces fuel expenses by 10.00%, from \u00a3440,000.00 to \u00a3396,000.00. With turnover and all other expenses held constant, the \u00a344,000.00 reduction increases EBITDA by the same amount.",
+                "topic": "simulation",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "fuel.reduction_percentage",
+                    "value": "0.10000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "fuel.original_expense",
+                    "value": "440000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "fuel.hypothetical_expense",
+                    "value": "396000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "expense_reduction",
+                    "value": "44000.00",
+                    "unit": "GBP"
+                  }
+                ]
+              },
+              {
+                "text": "In the scenario, EBITDA rises from \u00a3100,000.00 to \u00a3144,000.00 and EBITDA margin rises from 5.00% to 7.20% (+2.20 pp).",
+                "topic": "simulation",
+                "evidence_refs": [
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "original_ebitda",
+                    "value": "100000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "hypothetical_ebitda",
+                    "value": "144000.00",
+                    "unit": "GBP"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "original_margin",
+                    "value": "0.05000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "hypothetical_margin",
+                    "value": "0.07200000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "margin_improvement",
+                    "value": "0.02200000",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "The simulation excludes implementation costs and indirect financial or operational effects. It is hypothetical, not a forecast, and does not establish that the cut is achievable or guarantee any savings.",
+                "evidence_refs": [
+                  "E3"
+                ]
+              }
+            ],
+            "simulation_assumptions": [
+              "turnover_unchanged",
+              "other_expenses_unchanged",
+              "implementation_costs_excluded",
+              "indirect_effects_excluded",
+              "hypothetical_not_forecast",
+              "no_guaranteed_savings"
+            ]
+          },
+          "evidence": [
+            {
+              "kind": "simulation",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "expense_reduction": {
+                  "value": "44000.00",
+                  "unit": "GBP",
+                  "display": "\u00a344,000.00"
+                },
+                "original_ebitda": {
+                  "value": "100000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3100,000.00"
+                },
+                "hypothetical_ebitda": {
+                  "value": "144000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3144,000.00"
+                },
+                "original_margin": {
+                  "value": "0.05000000",
+                  "unit": "ratio",
+                  "display": "5.00%"
+                },
+                "hypothetical_margin": {
+                  "value": "0.07200000",
+                  "unit": "ratio",
+                  "display": "7.20%"
+                },
+                "margin_improvement": {
+                  "value": "0.02200000",
+                  "unit": "ratio_delta",
+                  "display": "+2.20 pp"
+                },
+                "remaining_gap": {
+                  "value": "0.03902439",
+                  "unit": "ratio_delta",
+                  "display": "+3.90 pp"
+                },
+                "fuel.original_expense": {
+                  "value": "440000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3440,000.00"
+                },
+                "fuel.hypothetical_expense": {
+                  "value": "396000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3396,000.00"
+                },
+                "fuel.reduction_percentage": {
+                  "value": "0.10000000",
+                  "unit": "ratio",
+                  "display": "10.00%"
+                }
+              },
+              "details": {
+                "scenario": "manual",
+                "assumptions": [
+                  "turnover_unchanged",
+                  "other_expenses_unchanged",
+                  "implementation_costs_excluded",
+                  "indirect_effects_excluded",
+                  "hypothetical_not_forecast",
+                  "no_guaranteed_savings"
+                ],
+                "backend_assumptions": {
+                  "turnover_unchanged": true,
+                  "other_expenses_unchanged": true,
+                  "implementation_costs_included": false,
+                  "indirect_financial_or_operational_effects_included": false,
+                  "hypothetical": true,
+                  "forecast": false,
+                  "achievable_savings_guaranteed": false
+                }
+              },
+              "reference": "E3"
+            }
+          ]
+        }
+      },
+      {
+        "route": "/api/v1/demo/companies/SME-004/statements/SME-004-2026/ai/investigation",
+        "http": 200,
+        "request": {
+          "question": "Where should I investigate profitability first? Distinguish financial observations from unverified explanations. Suggest conditional next steps only when supported, and say what information is missing.",
+          "history": [
+            {
+              "question": "Using the hypothetical simulation, what happens to EBITDA and margin if I reduce fuel expenses by 10% at unchanged turnover? Explain all scenario assumptions and limitations.",
+              "summary": "A 10.00% cut in fuel expenses would raise EBITDA from \u00a3100,000.00 to \u00a3144,000.00 and EBITDA margin from 5.00% to 7.20% (+2.20 pp), at unchanged turnover."
+            }
+          ]
+        },
+        "duration_ms": 16550,
+        "body": {
+          "request_id": "63f8e91f-c8d3-4960-ba44-1ab047379592",
+          "interaction": "investigation",
+          "status": "answered",
+          "reason": null,
+          "scope": {
+            "request_id": "63f8e91f-c8d3-4960-ba44-1ab047379592",
+            "company_id": "SME-004",
+            "statement_id": "SME-004-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "full_attribution",
+            "benchmark_available": true
+          },
+          "answer": {
+            "status": "answered",
+            "summary": "Start with staff costs: they make the largest accounting contribution to the EBITDA margin gap. Review how labour costs were recorded before and after the move to partial outsourcing before considering any changes. Fuel and other expenses are the next areas to check.",
+            "verified_observations": [
+              {
+                "text": "For the year ended 31 March 2026, your EBITDA margin was 5.00%, against an aggregate peer mean of 11.10%. The peer margin was 6.10 percentage points higher.",
+                "topic": "benchmark",
+                "evidence_refs": [
+                  "E1",
+                  "E5"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda_margin",
+                    "value": "0.05000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E5",
+                    "metric": "peer_margin",
+                    "value": "0.11102439",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E5",
+                    "metric": "gap_peer_minus_customer",
+                    "value": "0.06102439",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              },
+              {
+                "text": "Staff costs were 35.00% of turnover versus 30.86% for peers, contributing +4.14 pp to the gap. Fuel (+1.83 pp) and other expenses (+1.81 pp) were the next-largest positive contributions.",
+                "topic": "expense",
+                "evidence_refs": [
+                  "E6",
+                  "E3"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E6",
+                    "metric": "customer_ratio",
+                    "value": "0.35000000",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E6",
+                    "metric": "peer_mean_ratio",
+                    "value": "0.30860524",
+                    "unit": "ratio"
+                  },
+                  {
+                    "evidence_ref": "E6",
+                    "metric": "contribution",
+                    "value": "0.04139476",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "fuel.contribution",
+                    "value": "0.01830734",
+                    "unit": "ratio_delta"
+                  },
+                  {
+                    "evidence_ref": "E3",
+                    "metric": "other.contribution",
+                    "value": "0.01806779",
+                    "unit": "ratio_delta"
+                  }
+                ]
+              },
+              {
+                "text": "You reported a move to partial driver outsourcing from 1 October 2025. The earlier direct-employment entry is unconfirmed synthetic context, not a verified baseline.",
+                "topic": "context",
+                "evidence_refs": [
+                  "E4"
+                ],
+                "numerical_claims": []
+              }
+            ],
+            "hypotheses": [
+              {
+                "description": "Partial outsourcing may have changed where driver costs were recorded or what it cost to deliver the same amount of work. The annual figures do not establish either effect.",
+                "status": "unverified",
+                "supporting_context_refs": [
+                  "E4",
+                  "E3",
+                  "E6"
+                ],
+                "information_needed": "The pre-October staffing model, monthly payroll and overtime, outsourced-driver invoices and their ledger codes, and comparable delivery volumes before and after the change."
+              }
+            ],
+            "suggested_actions": [
+              {
+                "description": "Reconcile payroll and outsourced-driver invoices by month before and after October, then compare total driver costs for comparable workloads.",
+                "action_type": "investigation",
+                "evidence_refs": [
+                  "E3",
+                  "E4",
+                  "E6"
+                ],
+                "conditions": [
+                  "Do not treat the zero contractor line as proof there was no outsourced spend. Check where invoices were booked and account for changes in workload before drawing conclusions."
+                ]
+              },
+              {
+                "description": "Next, check whether fuel spend reflects price, mileage or consumption, and break down the other-expenses line by ledger account.",
+                "action_type": "investigation",
+                "evidence_refs": [
+                  "E3",
+                  "E4"
+                ],
+                "conditions": [
+                  "Use fuel invoices, mileage and consumption records, and ledger detail before deciding whether either category offers a practical improvement."
+                ]
+              }
+            ],
+            "follow_up_question": "Can you share monthly payroll and outsourced-driver costs, including where those invoices were booked, alongside delivery volumes before and after October?",
+            "limitations": [
+              {
+                "description": "The peer mean is a comparison, not a target. The accounting gaps do not establish inefficiency or how much, if anything, could be saved.",
+                "evidence_refs": [
+                  "E3",
+                  "E5",
+                  "E6"
+                ]
+              },
+              {
+                "description": "The outsourcing change is self-reported. The earlier staffing model is unconfirmed, and driver utilisation, overtime patterns, route characteristics and fuel purchasing terms are not available.",
+                "evidence_refs": [
+                  "E4"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "2000000.00",
+                  "unit": "GBP",
+                  "display": "\u00a32,000,000.00"
+                },
+                "ebitda": {
+                  "value": "100000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3100,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.05000000",
+                  "unit": "ratio",
+                  "display": "5.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "expense_breakdown",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "all_positive_contributions": {
+                  "value": "0.08520727",
+                  "unit": "ratio_delta",
+                  "display": "+8.52 pp"
+                },
+                "all_negative_contributions": {
+                  "value": "-0.02418288",
+                  "unit": "ratio_delta",
+                  "display": "-2.42 pp"
+                },
+                "staff.customer_ratio": {
+                  "value": "0.35000000",
+                  "unit": "ratio",
+                  "display": "35.00%"
+                },
+                "staff.peer_ratio": {
+                  "value": "0.30860524",
+                  "unit": "ratio",
+                  "display": "30.86%"
+                },
+                "staff.contribution": {
+                  "value": "0.04139476",
+                  "unit": "ratio_delta",
+                  "display": "+4.14 pp"
+                },
+                "contractors.customer_ratio": {
+                  "value": "0.00000000",
+                  "unit": "ratio",
+                  "display": "0.00%"
+                },
+                "contractors.peer_ratio": {
+                  "value": "0.00000000",
+                  "unit": "ratio",
+                  "display": "0.00%"
+                },
+                "contractors.contribution": {
+                  "value": "0.00000000",
+                  "unit": "ratio_delta",
+                  "display": "+0.00 pp"
+                },
+                "fuel.customer_ratio": {
+                  "value": "0.22000000",
+                  "unit": "ratio",
+                  "display": "22.00%"
+                },
+                "fuel.peer_ratio": {
+                  "value": "0.20169266",
+                  "unit": "ratio",
+                  "display": "20.17%"
+                },
+                "fuel.contribution": {
+                  "value": "0.01830734",
+                  "unit": "ratio_delta",
+                  "display": "+1.83 pp"
+                },
+                "maintenance.customer_ratio": {
+                  "value": "0.10000000",
+                  "unit": "ratio",
+                  "display": "10.00%"
+                },
+                "maintenance.peer_ratio": {
+                  "value": "0.11377425",
+                  "unit": "ratio",
+                  "display": "11.38%"
+                },
+                "maintenance.contribution": {
+                  "value": "-0.01377425",
+                  "unit": "ratio_delta",
+                  "display": "-1.38 pp"
+                },
+                "materials.customer_ratio": {
+                  "value": "0.00000000",
+                  "unit": "ratio",
+                  "display": "0.00%"
+                },
+                "materials.peer_ratio": {
+                  "value": "0.00000000",
+                  "unit": "ratio",
+                  "display": "0.00%"
+                },
+                "materials.contribution": {
+                  "value": "0.00000000",
+                  "unit": "ratio_delta",
+                  "display": "+0.00 pp"
+                },
+                "utilities.customer_ratio": {
+                  "value": "0.00000000",
+                  "unit": "ratio",
+                  "display": "0.00%"
+                },
+                "utilities.peer_ratio": {
+                  "value": "0.00000000",
+                  "unit": "ratio",
+                  "display": "0.00%"
+                },
+                "utilities.contribution": {
+                  "value": "0.00000000",
+                  "unit": "ratio_delta",
+                  "display": "+0.00 pp"
+                },
+                "premises.customer_ratio": {
+                  "value": "0.07000000",
+                  "unit": "ratio",
+                  "display": "7.00%"
+                },
+                "premises.peer_ratio": {
+                  "value": "0.06256262",
+                  "unit": "ratio",
+                  "display": "6.26%"
+                },
+                "premises.contribution": {
+                  "value": "0.00743738",
+                  "unit": "ratio_delta",
+                  "display": "+0.74 pp"
+                },
+                "insurance.customer_ratio": {
+                  "value": "0.05000000",
+                  "unit": "ratio",
+                  "display": "5.00%"
+                },
+                "insurance.peer_ratio": {
+                  "value": "0.06040863",
+                  "unit": "ratio",
+                  "display": "6.04%"
+                },
+                "insurance.contribution": {
+                  "value": "-0.01040863",
+                  "unit": "ratio_delta",
+                  "display": "-1.04 pp"
+                },
+                "other.customer_ratio": {
+                  "value": "0.16000000",
+                  "unit": "ratio",
+                  "display": "16.00%"
+                },
+                "other.peer_ratio": {
+                  "value": "0.14193221",
+                  "unit": "ratio",
+                  "display": "14.19%"
+                },
+                "other.contribution": {
+                  "value": "0.01806779",
+                  "unit": "ratio_delta",
+                  "display": "+1.81 pp"
+                }
+              },
+              "details": {
+                "categories": [
+                  {
+                    "category_id": "staff",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "contractors",
+                    "status": "verified_non_applicable"
+                  },
+                  {
+                    "category_id": "fuel",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "maintenance",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "materials",
+                    "status": "verified_non_applicable"
+                  },
+                  {
+                    "category_id": "utilities",
+                    "status": "verified_non_applicable"
+                  },
+                  {
+                    "category_id": "premises",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "insurance",
+                    "status": "observed_positive"
+                  },
+                  {
+                    "category_id": "other",
+                    "status": "observed_positive"
+                  }
+                ],
+                "method": "arithmetic_mean",
+                "contribution_totals_cover_all_categories": true,
+                "contribution_sign": "customer expense ratio minus peer expense ratio"
+              },
+              "reference": "E3"
+            },
+            {
+              "kind": "context",
+              "source": "customer_business_context",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "fields": {
+                  "driver_employment_model": {
+                    "versions": [
+                      {
+                        "value": "directly employed",
+                        "unit": null,
+                        "source": "synthetic_demo_supplement",
+                        "confirmation_status": "unconfirmed",
+                        "status": "unconfirmed",
+                        "effective_from": "2025-04-01",
+                        "effective_until": "2025-09-30",
+                        "revision_kind": "recorded"
+                      },
+                      {
+                        "value": "partially_outsourced",
+                        "unit": null,
+                        "source": "customer_reported",
+                        "confirmation_status": "confirmed",
+                        "status": "confirmed",
+                        "effective_from": "2025-10-01",
+                        "effective_until": null,
+                        "revision_kind": "change"
+                      }
+                    ]
+                  },
+                  "fleet_size": {
+                    "value": 22,
+                    "unit": "vehicles",
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "fuel_procurement_model": {
+                    "value": "unknown",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unknown",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  },
+                  "vehicle_ownership": {
+                    "value": "owned",
+                    "unit": null,
+                    "source": "synthetic_demo_supplement",
+                    "confirmation_status": "unconfirmed",
+                    "status": "unconfirmed",
+                    "effective_from": "2025-04-01",
+                    "effective_until": null,
+                    "revision_kind": "recorded"
+                  }
+                },
+                "unavailable_fields": [
+                  "driver_utilisation",
+                  "employee_count",
+                  "employment_model",
+                  "growth_status",
+                  "maintenance_arrangements",
+                  "overtime_months",
+                  "overtime_patterns",
+                  "peak_trading_months",
+                  "premises_arrangement",
+                  "recent_business_changes",
+                  "route_characteristics",
+                  "seasonal_delivery_demand",
+                  "seasonal_demand_patterns",
+                  "vehicle_utilisation"
+                ],
+                "independently_verified": false
+              },
+              "reference": "E4"
+            },
+            {
+              "kind": "benchmark",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "peer_margin": {
+                  "value": "0.11102439",
+                  "unit": "ratio",
+                  "display": "11.10%"
+                },
+                "peer_count": {
+                  "value": "41",
+                  "unit": "count",
+                  "display": "41"
+                },
+                "turnover_tolerance": {
+                  "value": "0.25",
+                  "unit": "ratio",
+                  "display": "25.00%"
+                },
+                "gap_peer_minus_customer": {
+                  "value": "0.06102439",
+                  "unit": "ratio_delta",
+                  "display": "+6.10 pp"
+                },
+                "gap_equivalent": {
+                  "value": "122048.78",
+                  "unit": "GBP",
+                  "display": "\u00a3122,048.78"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "reliability": "low_sensitivity",
+                "limitations": []
+              },
+              "reference": "E5"
+            },
+            {
+              "kind": "expense_details",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "customer_amount": {
+                  "value": "700000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3700,000.00"
+                },
+                "customer_ratio": {
+                  "value": "0.35000000",
+                  "unit": "ratio",
+                  "display": "35.00%"
+                },
+                "peer_mean_ratio": {
+                  "value": "0.30860524",
+                  "unit": "ratio",
+                  "display": "30.86%"
+                },
+                "peer_median_ratio": {
+                  "value": "0.30293520",
+                  "unit": "ratio",
+                  "display": "30.29%"
+                },
+                "peer_q1_ratio": {
+                  "value": "0.28076556",
+                  "unit": "ratio",
+                  "display": "28.08%"
+                },
+                "peer_q3_ratio": {
+                  "value": "0.33797089",
+                  "unit": "ratio",
+                  "display": "33.80%"
+                },
+                "peer_iqr_ratio": {
+                  "value": "0.05720534",
+                  "unit": "ratio_delta",
+                  "display": "+5.72 pp"
+                },
+                "contribution": {
+                  "value": "0.04139476",
+                  "unit": "ratio_delta",
+                  "display": "+4.14 pp"
+                },
+                "relative_difference": {
+                  "value": "0.13413498",
+                  "unit": "ratio",
+                  "display": "13.41%"
+                },
+                "monetary_equivalent": {
+                  "value": "82789.51",
+                  "unit": "GBP",
+                  "display": "\u00a382,789.51"
+                }
+              },
+              "details": {
+                "method": "arithmetic_mean",
+                "category_id": "staff",
+                "category_name": "Staff costs",
+                "expense_status": "observed_positive",
+                "expense_mean_sensitivity": "low",
+                "limitations": []
+              },
+              "reference": "E6"
+            }
+          ]
+        }
+      }
+    ],
+    "captures": [
+      "docs/screenshots/6-9-meridian-expense-insight.png",
+      "docs/screenshots/6-9-meridian-hypothetical.png",
+      "docs/screenshots/6-9-meridian-improvements.png"
+    ],
+    "pageErrors": []
+  },
+  "usage": {
+    "provider_requests": 34,
+    "cost_usd": "0.2459771",
+    "tokens": {
+      "input_tokens": 100914,
+      "output_tokens": 9357,
+      "cached_input_tokens": 26011,
+      "reasoning_tokens": 0
+    },
+    "median_browser_ai_ms": 11606,
+    "maximum_browser_ai_ms": 16550
+  },
+  "backend_telemetry": [
+    {
+      "request_id": "e514c6ec-5a51-44af-831d-0450098809bc",
+      "interaction": "overview",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 13276,
+      "llm_requests": 2,
+      "tool_rounds": 0,
+      "tool_calls": 0,
+      "tool_duration_ms": 0,
+      "input_tokens": 5813,
+      "output_tokens": 898,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "usage_reports": 2,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 11788,
+      "review_ms": 1403,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.020606",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "7f60955f-05f3-43f4-bc94-6109222195bd",
+      "interaction": "expense",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 9923,
+      "llm_requests": 2,
+      "tool_rounds": 0,
+      "tool_calls": 0,
+      "tool_duration_ms": 0,
+      "input_tokens": 5597,
+      "output_tokens": 609,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "usage_reports": 2,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 8651,
+      "review_ms": 1220,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.017284",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "b1a642e3-3bc0-4dfb-8349-ee2c52769429",
+      "interaction": "investigation",
+      "status": "limited",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 13106,
+      "llm_requests": 3,
+      "tool_rounds": 1,
+      "tool_calls": 2,
+      "tool_duration_ms": 2,
+      "input_tokens": 9285,
+      "output_tokens": 932,
+      "cached_input_tokens": 3580,
+      "reasoning_tokens": 0,
+      "usage_reports": 3,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 11902,
+      "review_ms": 1152,
+      "correction_ms": 0,
+      "final_status": "limited",
+      "estimated_cost_usd": "0.0210880",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "67d0992e-e4d7-44d7-b4d8-fb3d56292772",
+      "interaction": "investigation",
+      "status": "unavailable",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 10940,
+      "llm_requests": 3,
+      "tool_rounds": 1,
+      "tool_calls": 1,
+      "tool_duration_ms": 2,
+      "input_tokens": 9841,
+      "output_tokens": 764,
+      "cached_input_tokens": 3660,
+      "reasoning_tokens": 0,
+      "usage_reports": 3,
+      "validation": "rejected",
+      "failure_reason": "simulation_assumptions_missing",
+      "initial_schema": "passed",
+      "initial_validation": "rejected",
+      "initial_error": "expense_category_mismatch",
+      "risk": "not_classified",
+      "review_required": null,
+      "reviewer_verdicts": [],
+      "violation_codes": [],
+      "correction_attempted": true,
+      "generation_ms": 8614,
+      "review_ms": 0,
+      "correction_ms": 2285,
+      "final_status": "unavailable",
+      "estimated_cost_usd": "0.0203680",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "66148a88966a4ed58a9c92e2a04269f8",
+      "interaction": "memory_extraction",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 2476,
+      "llm_requests": 1,
+      "usage": {
+        "input_tokens": 1534,
+        "output_tokens": 102,
+        "cached_input_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "failure_reason": null,
+      "input_tokens": 1534,
+      "output_tokens": 102,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "estimated_cost_usd": "0.004088"
+    },
+    {
+      "request_id": "f7257601-f543-4148-a4a8-f8ceb6cb6ea4",
+      "interaction": "investigation",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 6489,
+      "llm_requests": 3,
+      "tool_rounds": 1,
+      "tool_calls": 1,
+      "tool_duration_ms": 2,
+      "input_tokens": 8282,
+      "output_tokens": 323,
+      "cached_input_tokens": 3675,
+      "reasoning_tokens": 0,
+      "usage_reports": 3,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 5175,
+      "review_ms": 1262,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.0128115",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "2dda1b9d-87e3-40de-ab9d-ceacaa1930e1",
+      "interaction": "investigation",
+      "status": "limited",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 11248,
+      "llm_requests": 4,
+      "tool_rounds": 1,
+      "tool_calls": 1,
+      "tool_duration_ms": 1,
+      "input_tokens": 11586,
+      "output_tokens": 685,
+      "cached_input_tokens": 3735,
+      "reasoning_tokens": 0,
+      "usage_reports": 4,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "rejected",
+      "initial_error": "expense_category_mismatch",
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": true,
+      "generation_ms": 7594,
+      "review_ms": 1128,
+      "correction_ms": 2473,
+      "final_status": "limited",
+      "estimated_cost_usd": "0.0229255",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "02a51eea-f621-4fb3-8c02-751de372676f",
+      "interaction": "overview",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 11585,
+      "llm_requests": 2,
+      "tool_rounds": 0,
+      "tool_calls": 0,
+      "tool_duration_ms": 0,
+      "input_tokens": 5785,
+      "output_tokens": 866,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "usage_reports": 2,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 10392,
+      "review_ms": 1137,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.020230",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "4ccb54f2-a23b-484a-821e-546438025984",
+      "interaction": "overview",
+      "status": "limited",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 16333,
+      "llm_requests": 3,
+      "tool_rounds": 0,
+      "tool_calls": 0,
+      "tool_duration_ms": 0,
+      "input_tokens": 7439,
+      "output_tokens": 1189,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "usage_reports": 3,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "rejected",
+      "initial_error": "unsubstantiated_financial_literal",
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": true,
+      "generation_ms": 7661,
+      "review_ms": 1254,
+      "correction_ms": 7392,
+      "final_status": "limited",
+      "estimated_cost_usd": "0.026768",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "3ce5817f-6520-46ae-8f62-d47cf2f06717",
+      "interaction": "overview",
+      "status": "limited",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 6808,
+      "llm_requests": 2,
+      "tool_rounds": 0,
+      "tool_calls": 0,
+      "tool_duration_ms": 0,
+      "input_tokens": 3921,
+      "output_tokens": 458,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "usage_reports": 2,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 5734,
+      "review_ms": 1065,
+      "correction_ms": 0,
+      "final_status": "limited",
+      "estimated_cost_usd": "0.012422",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "ec7a014f-1922-48ee-b7b5-31a341deace2",
+      "interaction": "expense",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 9117,
+      "llm_requests": 2,
+      "tool_rounds": 0,
+      "tool_calls": 0,
+      "tool_duration_ms": 0,
+      "input_tokens": 5722,
+      "output_tokens": 631,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "usage_reports": 2,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 7937,
+      "review_ms": 1132,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.017754",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "7a3f95a2-c4b7-4b7a-9d4f-548876766b90",
+      "interaction": "investigation",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 11690,
+      "llm_requests": 3,
+      "tool_rounds": 1,
+      "tool_calls": 1,
+      "tool_duration_ms": 1,
+      "input_tokens": 8497,
+      "output_tokens": 750,
+      "cached_input_tokens": 3587,
+      "reasoning_tokens": 0,
+      "usage_reports": 3,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 10524,
+      "review_ms": 1125,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.0176787",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    },
+    {
+      "request_id": "63f8e91f-c8d3-4960-ba44-1ab047379592",
+      "interaction": "investigation",
+      "status": "answered",
+      "model": "gpt-6.2-sol",
+      "duration_ms": 16542,
+      "llm_requests": 4,
+      "tool_rounds": 2,
+      "tool_calls": 4,
+      "tool_duration_ms": 4,
+      "input_tokens": 17612,
+      "output_tokens": 1150,
+      "cached_input_tokens": 7774,
+      "reasoning_tokens": 0,
+      "usage_reports": 4,
+      "validation": "passed",
+      "failure_reason": null,
+      "initial_schema": "passed",
+      "initial_validation": "passed",
+      "initial_error": null,
+      "risk": "semantic_review",
+      "review_required": true,
+      "reviewer_verdicts": [
+        "pass"
+      ],
+      "violation_codes": [],
+      "correction_attempted": false,
+      "generation_ms": 15207,
+      "review_ms": 1288,
+      "correction_ms": 0,
+      "final_status": "answered",
+      "estimated_cost_usd": "0.0319534",
+      "actual_models": [
+        "gpt-6.2-sol"
+      ]
+    }
+  ],
+  "isolation": {
+    "live_schema_removed": true,
+    "remaining_evaluation_schemas": 0,
+    "demo_customer_facts": 0,
+    "demo_proposals": 0
+  }
+}

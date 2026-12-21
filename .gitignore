@@ -1,0 +1,41 @@
+.env
+.env.*
+!.env.example
+*.local
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+coverage/
+.DS_Store
+compose.override.yaml
+
+# Local assessment video deliverables and raw footage
+/demo-video/
+
+# Delivery archives, source media and local preparation
+*.zip
+*.mp4
+*.mov
+*.webm
+*.mkv
+/recordings/
+/local/
+/private/
+/interview-prep/
+/assessment-data/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Keep input data local. Publish only provenance and the synthetic manifest.
+/data/*
+!/data/README.md
+!/data/synthetic-manifest.json
+
+# Other generated local tooling
+.ruff_cache/
+.mypy_cache/
+*.log

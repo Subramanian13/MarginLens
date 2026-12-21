@@ -1,0 +1,13 @@
+# Explicit local override. The standard Compose services keep paid AI and developer access off.
+services:
+  backend:
+    environment:
+      AI_ENABLED: "${AI_ENABLED:-true}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
+      OPENAI_MODEL: "${OPENAI_MODEL:-gpt-6.2-sol}"
+      AI_REVIEWER_MODEL: "${AI_REVIEWER_MODEL:-gpt-6.2-sol}"
+      OBSERVABILITY_ENABLED: "${OBSERVABILITY_ENABLED:-false}"
+      DEVELOPER_ACCESS_TOKEN: "${DEVELOPER_ACCESS_TOKEN:-}"
+  frontend:
+    environment:
+      VITE_DEVELOPER_VIEW: "${OBSERVABILITY_ENABLED:-false}"

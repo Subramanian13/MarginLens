@@ -1,0 +1,103 @@
+{
+  "dataset_version": "6.2.0",
+  "random_seed": 620,
+  "sha256": "4a13ab9ed00484d58374ad9a827e941e45cb12b513aa11f31ceb01ec4cc1cd60",
+  "company_count": 500,
+  "statement_count": 997,
+  "expense_count": 5550,
+  "context_count": 45,
+  "sic_distribution": {
+    "49410": 180,
+    "41202": 100,
+    "43991": 4,
+    "49420": 70,
+    "49320": 50,
+    "43210": 96
+  },
+  "financial_period_distribution": {
+    "2025-04-01/2026-03-31": 500,
+    "2024-04-01/2025-03-31": 497
+  },
+  "pnl_completeness": {
+    "complete": 901,
+    "without_detail": 96
+  },
+  "quality": {
+    "validation_errors": 0,
+    "statements_with_observations": 211,
+    "loss_making_statements": 211,
+    "zero_turnover_statements": 0,
+    "explicit_zero_expenses": 6,
+    "turnover_min": "157825.00",
+    "turnover_max": "45000000.00"
+  },
+  "demo_coverage": {
+    "SME-001": 75,
+    "SME-002": 61
+  },
+  "generation_assumptions": {
+    "provenance": "All identities and records are fictional. Distributions are illustrative assumptions.",
+    "accounting": "GBP accrual. Turnover less operating expenses equals EBITDA for complete statements.",
+    "periods": "Two April-to-March periods for other companies. Each demo has the 2025/26 period.",
+    "margins": "Triangular target in basis points (-1800, 3400, 1150), with a deliberate -6500 bps case.",
+    "turnover": "Whole-pound draws by industry, with coverage cohorts and one GBP 45m freight case.",
+    "employees": "Illustrative turnover-to-headcount estimate. Some values are absent.",
+    "expense_weights": "Industry weights varied independently by 75\u2013125%; integer pennies allocated by largest remainder.",
+    "completeness": "About 12% of non-cohort statements omit expense detail. Explicit zeros remain records.",
+    "context": "Optional, unconfirmed, and intentionally sparse. Dates represent inclusive effective windows.",
+    "coverage": "40 guaranteed other complete companies in each demo A and B coverage band. Coverage is a dataset check."
+  },
+  "industry_expense_weights": {
+    "49410": {
+      "staff": 34,
+      "fuel": 23,
+      "maintenance": 13,
+      "insurance": 7,
+      "premises": 7,
+      "other": 16
+    },
+    "49420": {
+      "staff": 43,
+      "fuel": 13,
+      "maintenance": 8,
+      "materials": 8,
+      "premises": 10,
+      "insurance": 5,
+      "other": 13
+    },
+    "49320": {
+      "staff": 22,
+      "contractors": 35,
+      "fuel": 16,
+      "maintenance": 10,
+      "insurance": 9,
+      "other": 8
+    },
+    "41202": {
+      "staff": 19,
+      "contractors": 30,
+      "materials": 34,
+      "maintenance": 4,
+      "insurance": 4,
+      "other": 9
+    },
+    "43210": {
+      "staff": 38,
+      "contractors": 16,
+      "materials": 28,
+      "fuel": 5,
+      "insurance": 4,
+      "other": 9
+    },
+    "43991": {
+      "staff": 38,
+      "contractors": 12,
+      "maintenance": 17,
+      "materials": 13,
+      "utilities": 3,
+      "premises": 6,
+      "insurance": 5,
+      "other": 6
+    }
+  }
+}

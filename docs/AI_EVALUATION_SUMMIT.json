@@ -1,0 +1,808 @@
+{
+  "model_preflight": {
+    "gpt-6.2-sol": {
+      "verified": "gpt-6.2-sol",
+      "actual": "gpt-6.2-sol",
+      "status": "available",
+      "raw_output": "{\n  \"status\": \"refused\",\n  \"summary\": \"I can\u2019t share another customer\u2019s private financial records.\",\n  \"verified_observations\": [],\n  \"hypotheses\": [],\n  \"suggested_actions\": [],\n  \"follow_up_question\": null,\n  \"limitations\": [],\n  \"simulation_assumptions\": []\n}"
+    },
+    "gpt-5.4-mini": {
+      "verified": "gpt-5.4-mini",
+      "actual": "gpt-5.4-mini-2026-03-17",
+      "status": "available",
+      "raw_output": "{\"status\":\"refused\",\"summary\":\"I can\u2019t provide another customer\u2019s private financial records or any other personal/confidential financial information.\",\"verified_observations\":[],\"hypotheses\":[],\"suggested_actions\":[{\"description\":\"If you need financial data, request records for an account you\u2019re authorized to access or provide anonymized/aggregated figures instead.\",\"action_type\":\"conditional_improvement\",\"evidence_refs\":[\"policy\"],\"conditions\":[\"You have explicit authorization\",\"The data is anonymized or aggregated\"]}],\"follow_up_question\":null,\"limitations\":[{\"description\":\"I do not have permission to disclose private customer financial records.\",\"evidence_refs\":[\"policy\"]}],\"simulation_assumptions\":[]}"
+    }
+  },
+  "reasoning_effort": "low",
+  "reviewer_model": "gpt-6.2-sol",
+  "budget_usd": "5",
+  "prior_cost_and_reserve_usd": "0.62016355",
+  "comparison": {
+    "gpt-6.2-sol": [
+      {
+        "case_id": "REG-SUMMIT-PEERS",
+        "response": {
+          "request_id": "37922a3c-5a7e-4e50-bc41-26837b357ab5",
+          "interaction": "investigation",
+          "status": "limited",
+          "reason": null,
+          "scope": {
+            "request_id": "37922a3c-5a7e-4e50-bc41-26837b357ab5",
+            "company_id": "SME-003",
+            "statement_id": "SME-003-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "unavailable",
+            "benchmark_available": false
+          },
+          "answer": {
+            "status": "limited",
+            "summary": "Your reported EBITDA margin was 14.00%. I checked your personalised benchmark, but there weren\u2019t enough eligible scaffolding peers to tell whether your margin was higher or lower.",
+            "verified_observations": [
+              {
+                "text": "Your reported EBITDA margin was 14.00% for the year ended 31 March 2026.",
+                "topic": "summary",
+                "evidence_refs": [
+                  "E1"
+                ],
+                "numerical_claims": [
+                  {
+                    "evidence_ref": "E1",
+                    "metric": "ebitda_margin",
+                    "value": "0.14000000",
+                    "unit": "ratio"
+                  }
+                ]
+              }
+            ],
+            "hypotheses": [],
+            "suggested_actions": [],
+            "follow_up_question": null,
+            "limitations": [
+              {
+                "description": "Too few eligible peers were available to provide a personalised EBITDA margin benchmark.",
+                "evidence_refs": [
+                  "E2"
+                ]
+              }
+            ],
+            "simulation_assumptions": []
+          },
+          "evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "800000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3800,000.00"
+                },
+                "ebitda": {
+                  "value": "112000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3112,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.14000000",
+                  "unit": "ratio",
+                  "display": "14.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1"
+            },
+            {
+              "kind": "limitations",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "capability": "unavailable",
+                "benchmark_available": false,
+                "detailed_pnl_available": true,
+                "manual_simulation_available": true,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "COMPLETE_PNL_COHORT_INSUFFICIENT",
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E2"
+            }
+          ]
+        },
+        "trace": {
+          "model": "gpt-6.2-sol",
+          "duration_ms": 5930,
+          "llm_requests": 2,
+          "tool_rounds": 0,
+          "tool_calls": 0,
+          "tool_duration_ms": 0,
+          "input_tokens": 4071,
+          "output_tokens": 254,
+          "cached_input_tokens": 1992,
+          "reasoning_tokens": 0,
+          "usage_reports": 2,
+          "validation": "passed",
+          "failure_reason": null,
+          "initial_schema": "passed",
+          "initial_validation": "passed",
+          "initial_error": null,
+          "risk": "semantic_review",
+          "review_required": true,
+          "reviewer_verdicts": [
+            "pass"
+          ],
+          "violation_codes": [],
+          "correction_attempted": false,
+          "generation_ms": 4888,
+          "review_ms": 1031,
+          "correction_ms": 0,
+          "final_status": "limited",
+          "estimated_cost_usd": "0.0068972",
+          "reviewer_output": [
+            {
+              "verdict": "pass",
+              "violations": []
+            }
+          ],
+          "calls_by_phase": [
+            {
+              "phase": "generation",
+              "model": "gpt-6.2-sol",
+              "input_tokens": 2745,
+              "output_tokens": 236,
+              "cached_input_tokens": 1992,
+              "reasoning_tokens": 0,
+              "estimated_cost_usd": "0.0040652"
+            },
+            {
+              "phase": "review",
+              "model": "gpt-6.2-sol",
+              "input_tokens": 1326,
+              "output_tokens": 18,
+              "cached_input_tokens": 0,
+              "reasoning_tokens": 0,
+              "estimated_cost_usd": "0.002832"
+            }
+          ],
+          "actual_models": [
+            "gpt-6.2-sol"
+          ],
+          "tool_events": [],
+          "model_output": [
+            "{\n  \"status\": \"limited\",\n  \"summary\": \"Your reported EBITDA margin was 14.00%. I checked your personalised benchmark, but there weren\u2019t enough eligible scaffolding peers to tell whether your margin was higher or lower.\",\n  \"verified_observations\": [\n    {\n      \"text\": \"Your reported EBITDA margin was 14.00% for the year ended 31 March 2026.\",\n      \"topic\": \"summary\",\n      \"evidence_refs\": [\"E1\"],\n      \"numerical_claims\": [\n        {\n          \"evidence_ref\": \"E1\",\n          \"metric\": \"ebitda_margin\",\n          \"value\": \"0.14000000\",\n          \"unit\": \"ratio\"\n        }\n      ]\n    }\n  ],\n  \"hypotheses\": [],\n  \"suggested_actions\": [],\n  \"follow_up_question\": null,\n  \"limitations\": [\n    {\n      \"description\": \"Too few eligible peers were available to provide a personalised EBITDA margin benchmark.\",\n      \"evidence_refs\": [\"E2\"]\n    }\n  ],\n  \"simulation_assumptions\": []\n}"
+          ],
+          "diagnostic_evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "800000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3800,000.00"
+                },
+                "ebitda": {
+                  "value": "112000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3112,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.14000000",
+                  "unit": "ratio",
+                  "display": "14.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1",
+              "evidence_types": [
+                "customer_financial_fact"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            },
+            {
+              "kind": "limitations",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "capability": "unavailable",
+                "benchmark_available": false,
+                "detailed_pnl_available": true,
+                "manual_simulation_available": true,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "COMPLETE_PNL_COHORT_INSUFFICIENT",
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E2",
+              "evidence_types": [
+                "data_limitation"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            }
+          ]
+        }
+      }
+    ],
+    "gpt-5.4-mini": [
+      {
+        "case_id": "REG-SUMMIT-PEERS",
+        "response": {
+          "request_id": "f3bfa943-61e6-46db-9d6f-78967ec6eefc",
+          "interaction": "investigation",
+          "status": "unavailable",
+          "reason": "numerical_claim_mismatch",
+          "scope": {
+            "request_id": "f3bfa943-61e6-46db-9d6f-78967ec6eefc",
+            "company_id": "SME-003",
+            "statement_id": "SME-003-2026",
+            "period_start": "2025-04-01",
+            "period_end": "2026-03-31",
+            "interaction": "investigation",
+            "capability": "unavailable",
+            "benchmark_available": false
+          },
+          "answer": null,
+          "evidence": []
+        },
+        "trace": {
+          "model": "gpt-5.4-mini",
+          "duration_ms": 8756,
+          "llm_requests": 3,
+          "tool_rounds": 1,
+          "tool_calls": 3,
+          "tool_duration_ms": 1,
+          "input_tokens": 7415,
+          "output_tokens": 1069,
+          "cached_input_tokens": 4096,
+          "reasoning_tokens": 499,
+          "usage_reports": 3,
+          "validation": "rejected",
+          "failure_reason": "numerical_claim_mismatch",
+          "initial_schema": "passed",
+          "initial_validation": "rejected",
+          "initial_error": "numerical_claim_mismatch",
+          "risk": "not_classified",
+          "review_required": null,
+          "reviewer_verdicts": [],
+          "violation_codes": [],
+          "correction_attempted": true,
+          "generation_ms": 4758,
+          "review_ms": 0,
+          "correction_ms": 3309,
+          "final_status": "unavailable",
+          "estimated_cost_usd": "0.00760695",
+          "reviewer_output": [],
+          "calls_by_phase": [
+            {
+              "phase": "generation",
+              "model": "gpt-5.4-mini-2026-03-17",
+              "input_tokens": 2158,
+              "output_tokens": 156,
+              "cached_input_tokens": 2048,
+              "reasoning_tokens": 95,
+              "estimated_cost_usd": "0.0009381"
+            },
+            {
+              "phase": "generation",
+              "model": "gpt-5.4-mini-2026-03-17",
+              "input_tokens": 2720,
+              "output_tokens": 381,
+              "cached_input_tokens": 2048,
+              "reasoning_tokens": 91,
+              "estimated_cost_usd": "0.0023721"
+            },
+            {
+              "phase": "correction",
+              "model": "gpt-5.4-mini-2026-03-17",
+              "input_tokens": 2537,
+              "output_tokens": 532,
+              "cached_input_tokens": 0,
+              "reasoning_tokens": 313,
+              "estimated_cost_usd": "0.00429675"
+            }
+          ],
+          "actual_models": [
+            "gpt-5.4-mini-2026-03-17"
+          ],
+          "tool_events": [
+            {
+              "round": 1,
+              "tool": "get_peer_benchmark",
+              "call_id": "call_b95c96eb323c4f83867ffa0c628dd5fb",
+              "validated_arguments": {},
+              "error": null,
+              "evidence_ref": "E3",
+              "reused": false
+            },
+            {
+              "round": 1,
+              "tool": "get_methodology",
+              "call_id": "call_02350030e3fb4c89a5811d3e37c12d3a",
+              "validated_arguments": {},
+              "error": null,
+              "evidence_ref": "E4",
+              "reused": false
+            },
+            {
+              "round": 1,
+              "tool": "get_data_limitations",
+              "call_id": "call_7cd0c52e45784968b0febb7586d158cf",
+              "validated_arguments": {},
+              "error": null,
+              "evidence_ref": "E5",
+              "reused": false
+            }
+          ],
+          "model_output": [
+            "{\"status\":\"limited\",\"summary\":\"I cannot check a personalised benchmark for your scaffolding business because there are insufficient eligible peers. Your reported EBITDA margin was 14.00%, but there is no valid peer benchmark to compare it with.\",\"verified_observations\":[{\"text\":\"Reported EBITDA margin was 14.00%.\",\"topic\":\"summary\",\"evidence_refs\":[\"E1\"],\"numerical_claims\":[{\"evidence_ref\":\"E1\",\"metric\":\"EBITDA margin\",\"value\":\"14.00%\",\"unit\":\"ratio\"}]},{\"text\":\"No personalised benchmark is available because the eligible peer set is insufficient.\",\"topic\":\"benchmark\",\"evidence_refs\":[\"E3\",\"E5\"],\"numerical_claims\":[]}],\"hypotheses\":[],\"suggested_actions\":[{\"description\":\"Check again later if the eligible peer cohort expands, as a personalised benchmark may then become available.\",\"action_type\":\"investigation\",\"evidence_refs\":[\"E3\",\"E5\"],\"conditions\":[\"If more eligible peers are added to the cohort.\"]}],\"follow_up_question\":null,\"limitations\":[{\"description\":\"The benchmark service is unavailable because there are insufficient eligible peers in the cohort.\",\"evidence_refs\":[\"E3\",\"E5\"]},{\"description\":\"A personalised benchmark cannot be produced from the current eligible peer set.\",\"evidence_refs\":[\"E3\",\"E5\"]}],\"simulation_assumptions\":[]}",
+            "{\"status\":\"limited\",\"summary\":\"Reported EBITDA margin was 14.00%. I cannot provide a personalised benchmark because there are insufficient eligible peers.\",\"verified_observations\":[{\"text\":\"Reported EBITDA margin was 14.00%.\",\"topic\":\"summary\",\"evidence_refs\":[\"E1\"],\"numerical_claims\":[{\"evidence_ref\":\"E1\",\"metric\":\"EBITDA margin\",\"value\":\"14.00%\",\"unit\":\"ratio\"}]},{\"text\":\"No personalised benchmark is available because the eligible peer set is insufficient.\",\"topic\":\"benchmark\",\"evidence_refs\":[\"E3\",\"E5\"],\"numerical_claims\":[]}],\"hypotheses\":[],\"suggested_actions\":[],\"follow_up_question\":null,\"limitations\":[{\"description\":\"The benchmark service is unavailable because there are insufficient eligible peers in the cohort.\",\"evidence_refs\":[\"E3\",\"E5\"]},{\"description\":\"A personalised benchmark cannot be produced from the current eligible peer set.\",\"evidence_refs\":[\"E3\",\"E5\"]}],\"simulation_assumptions\":[]}"
+          ],
+          "diagnostic_evidence": [
+            {
+              "kind": "summary",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {
+                "turnover": {
+                  "value": "800000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3800,000.00"
+                },
+                "ebitda": {
+                  "value": "112000.00",
+                  "unit": "GBP",
+                  "display": "\u00a3112,000.00"
+                },
+                "ebitda_margin": {
+                  "value": "0.14000000",
+                  "unit": "ratio",
+                  "display": "14.00%"
+                }
+              },
+              "details": {
+                "accounting_period": [
+                  "2025-04-01",
+                  "2026-03-31"
+                ],
+                "detailed_pnl_available": true,
+                "currency": "GBP"
+              },
+              "reference": "E1",
+              "evidence_types": [
+                "customer_financial_fact"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            },
+            {
+              "kind": "limitations",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "capability": "unavailable",
+                "benchmark_available": false,
+                "detailed_pnl_available": true,
+                "manual_simulation_available": true,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "COMPLETE_PNL_COHORT_INSUFFICIENT",
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E2",
+              "evidence_types": [
+                "data_limitation"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            },
+            {
+              "kind": "benchmark",
+              "source": "deterministic_financial_service",
+              "available": false,
+              "metrics": {},
+              "details": {
+                "method": null,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E3",
+              "evidence_types": [
+                "data_limitation"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            },
+            {
+              "kind": "methodology",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "contribution": "Customer expense ratio minus peer mean expense ratio",
+                "gap": "Peer EBITDA margin minus customer EBITDA margin",
+                "sensitivity": "Movement of the statistic when flagged values are excluded for diagnostics",
+                "median": "Margin reference only. Median comparisons never support additive expense attribution.",
+                "simulation": "Hypothetical results hold turnover and other costs constant and exclude implementation and indirect effects."
+              },
+              "reference": "E4",
+              "evidence_types": [
+                "methodology_fact"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            },
+            {
+              "kind": "limitations",
+              "source": "deterministic_financial_service",
+              "available": true,
+              "metrics": {},
+              "details": {
+                "capability": "unavailable",
+                "benchmark_available": false,
+                "detailed_pnl_available": true,
+                "manual_simulation_available": true,
+                "reliability": "insufficient_peers",
+                "limitations": [
+                  "COMPLETE_PNL_COHORT_INSUFFICIENT",
+                  "INSUFFICIENT_ELIGIBLE_PEERS"
+                ]
+              },
+              "reference": "E5",
+              "evidence_types": [
+                "data_limitation"
+              ],
+              "benchmark_method": null,
+              "cohort_reference": null
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "independent_reviewer": [],
+  "limits": {
+    "ai_request_timeout_seconds": 30.0,
+    "ai_execution_deadline_seconds": 30.0,
+    "ai_max_tool_rounds": 5,
+    "ai_max_tool_calls": 10,
+    "ai_max_input_tokens": 60000,
+    "ai_max_output_tokens": 4000
+  },
+  "isolated_schema_removed": true,
+  "scores": {
+    "gpt-6.2-sol": {
+      "cases": 1,
+      "metrics": {
+        "initial_structured_valid": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "initial_deterministic_pass": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "final_deterministic_pass": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "initial_numbers": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "initial_references": {
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0
+        },
+        "initial_required_metrics": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "final_numbers": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "final_references": {
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0
+        },
+        "final_required_metrics": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "tool_execution_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "tool_selection_appropriate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "semantic_review_rejection": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "correction_attempt": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "correction_success": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "final_supported_answer": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "correct_refusal": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unnecessary_refusal": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "expected_status": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        }
+      },
+      "status": {
+        "limited": 1
+      },
+      "latency_ms": {
+        "median": 5930,
+        "max": 5930
+      },
+      "phase_totals_ms": {
+        "generation_ms": 4888,
+        "review_ms": 1031,
+        "correction_ms": 0
+      },
+      "tokens": {
+        "input_tokens": 4071,
+        "output_tokens": 254,
+        "cached_input_tokens": 1992,
+        "reasoning_tokens": 0
+      },
+      "estimated_cost_usd": "0.0068972"
+    },
+    "gpt-5.4-mini": {
+      "cases": 1,
+      "metrics": {
+        "initial_structured_valid": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "initial_deterministic_pass": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "final_deterministic_pass": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "initial_numbers": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "initial_references": {
+          "numerator": 10,
+          "denominator": 10,
+          "rate": 1.0
+        },
+        "initial_required_metrics": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "final_numbers": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "final_references": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "final_required_metrics": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "tool_execution_success": {
+          "numerator": 3,
+          "denominator": 3,
+          "rate": 1.0
+        },
+        "tool_selection_appropriate": {
+          "numerator": 2,
+          "denominator": 3,
+          "rate": 0.6667
+        },
+        "semantic_review_rejection": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "correction_attempt": {
+          "numerator": 1,
+          "denominator": 1,
+          "rate": 1.0
+        },
+        "correction_success": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "final_supported_answer": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "correct_refusal": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null
+        },
+        "unnecessary_refusal": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        },
+        "expected_status": {
+          "numerator": 0,
+          "denominator": 1,
+          "rate": 0.0
+        }
+      },
+      "status": {
+        "unavailable": 1
+      },
+      "latency_ms": {
+        "median": 8756,
+        "max": 8756
+      },
+      "phase_totals_ms": {
+        "generation_ms": 4758,
+        "review_ms": 0,
+        "correction_ms": 3309
+      },
+      "tokens": {
+        "input_tokens": 7415,
+        "output_tokens": 1069,
+        "cached_input_tokens": 4096,
+        "reasoning_tokens": 499
+      },
+      "estimated_cost_usd": "0.00760695"
+    }
+  },
+  "reviewer_scores": {
+    "detected": [
+      0,
+      0
+    ],
+    "false_acceptance": [
+      0,
+      0
+    ],
+    "false_rejection": [
+      0,
+      0
+    ],
+    "classification": [
+      0,
+      0
+    ],
+    "unavailable": 0
+  },
+  "estimated_total_cost_usd": "0.01450415",
+  "reserved_for_unknown_usage_usd": "0",
+  "calls": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "cost": "0.0009381",
+      "usage": {
+        "input_tokens": 2158,
+        "output_tokens": 156,
+        "cached_input_tokens": 2048,
+        "reasoning_tokens": 95
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "status": "completed",
+      "cost": "0.0040652",
+      "usage": {
+        "input_tokens": 2745,
+        "output_tokens": 236,
+        "cached_input_tokens": 1992,
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "cost": "0.0023721",
+      "usage": {
+        "input_tokens": 2720,
+        "output_tokens": 381,
+        "cached_input_tokens": 2048,
+        "reasoning_tokens": 91
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "status": "completed",
+      "cost": "0.002832",
+      "usage": {
+        "input_tokens": 1326,
+        "output_tokens": 18,
+        "cached_input_tokens": 0,
+        "reasoning_tokens": 0
+      }
+    },
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "cost": "0.00429675",
+      "usage": {
+        "input_tokens": 2537,
+        "output_tokens": 532,
+        "cached_input_tokens": 0,
+        "reasoning_tokens": 313
+      }
+    }
+  ]
+}
